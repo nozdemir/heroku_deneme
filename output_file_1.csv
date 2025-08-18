@@ -1,0 +1,756 @@
+id,name,org,year,organization_name,department,country,org_id,dept_id
+53f4761cdabfaeee22a8e6f0,Derya Cavdar,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f3a300dabfae4b34ac628c,H. Birkan Yilmaz,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f832b8dabfae9467ddd383,Tuna Tugcu,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f432abdabfaeb22f44b2da,Fatih Alagöz,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f56d53dabfae7205f8045b,Dervis Karaboga,"Erciyes University, The Department of Computer Engineering, Melikgazi, 38039 Kayseri, Turkey",2009,Erciyes University,The Department of Computer Engineering,,org_10001,dept_10001
+53f44e1cdabfaec09f1e6e91,Bahriye Akay,"Erciyes University, The Department of Computer Engineering, Melikgazi, 38039 Kayseri, Turkey",2009,Erciyes University,The Department of Computer Engineering,,org_10001,dept_10001
+53f45ea5dabfaedd74e4bcfa,Casey Zielsdorff,"Department of Engineering and Technology Management, Portland State University, Portland OR 97207, USA.",2010,Portland State University,Department of Engineering and Technology Management,,org_10002,dept_10002
+53f43ae9dabfaee0d9b90333,Chris McGinnis,"Department of Engineering and Technology Management, Portland State University, Portland OR 97207, USA.",2010,Portland State University,Department of Engineering and Technology Management,,org_10002,dept_10002
+53f43380dabfaeecd6942252,Tugrul Daim,"Department of Engineering and Technology Management, Portland State University, Portland OR 97207, USA.",2010,Portland State University,Department of Engineering and Technology Management,,org_10002,dept_10002
+53f4534adabfaee02ad4d052,Nuri Basoglu,"Department of Management of Information Systems, Bogazici University, Bebek, Istanbul 34342, Turkey",2010,Bogazici University,Department of Management of Information Systems,,org_10000,dept_10003
+53f44c13dabfaedf435e36e9,Seren Soner,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f452e9dabfaee0d9be638e,Can Özturan,"Department of Computer Engineering, Bogazici University, Istanbul, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f453ccdabfaee0d9be9bb2,Ana Magazinius,"Department of Computer Science and Engineering, Chalmers University of Technology, Sweden",2012,Chalmers University of Technology,Department of Computer Science and Engineering,,org_10003,dept_10004
+53f452b9dabfaeecd69dd5b9,Sofia Börjesson,"Department of Technology Management and Economics, Chalmers University of Technology, Sweden",2012,Chalmers University of Technology,Department of Technology Management and Economics,,org_10003,dept_10005
+563203d545cedb3399f93a59,Robert Feldt,"Department of Computer Science and Engineering, Chalmers University of Technology, Sweden",2012,Chalmers University of Technology,Department of Computer Science and Engineering,,org_10003,dept_10004
+53f42e25dabfaedce54cf340,Servet Hasgül,"Osmangazi University, Eskişehir, Turkey",2005,Osmangazi University,,,org_10004,
+53f431afdabfaee02ac9774b,Alptuǧ Selçuk Büyüksünetçi,"Osmangazi University, Eskişehir, Turkey",2005,Osmangazi University,,,org_10004,
+53f43a82dabfaedf435a651f,Khalid A. Eldrandaly,"Zagazig Univ, Coll Comp, Dept Informat Syst, Zagazig, Egypt",2008,Zagazig Univ,Dept Informat Syst,,org_10005,dept_10006
+53f42e34dabfaee43ebcf6f0,Abdel-azim Negm,"Zagazig Univ, Coll Engn, Water Engn Dept, Zagazig, Egypt",2008,Zagazig Univ,Water Engn Dept,,org_10005,dept_10007
+53f45018dabfaee43eca4024,Acar Tamersoy,"Vanderbilt Univ, Dept Biomed Informat, 221 Kirkland Hall, Nashville, TN 37232 USA",2012,Vanderbilt Univ,Dept Biomed Informat,,org_10006,dept_10008
+53f45911dabfaee2a1d7e5d4,Grigorios Loukides,"Cardiff Univ, Sch Comp Sci & Informat, Cardiff CF24 3AA, S Glam, Wales",2012,Cardiff Univ,,,org_10007,
+53f47b82dabfaec09f28f2ba,Mehmet Ercan Nergiz,"Zirve Univ, Dept Comp Engn, TR-27260 Gaziantep, Turkey",2012,Zirve Univ,Dept Comp Engn,,org_10008,dept_10009
+53f43018dabfaee43ebe7ba0,Yucel Saygin,"Sabanci Univ, Dept Comp Sci & Engn, TR-34956 Istanbul, Turkey",2012,Sabanci Univ,Dept Comp Sci & Engn,,org_10009,dept_10010
+54484851dabfae87b7dfe080,Bradley Malin,"Vanderbilt Univ, Dept Biomed Informat, Nashville, TN 37232 USA",2012,Vanderbilt Univ,Dept Biomed Informat,,org_10006,dept_10008
+author_000001,Kemal Keskin,"Department of Electrical & Electronics Engineering, Eskisehir Osmangazi University, Eskisehir, Turkey",2016,Eskisehir Osmangazi University,Department of Electrical & Electronics Engineering,,org_10010,dept_10011
+53f43ed1dabfaefedbb01d17,Abdurrahman Karamancioglu,"Department of Electrical & Electronics Engineering, Eskisehir Osmangazi University, Eskisehir, Turkey",2016,Eskisehir Osmangazi University,Department of Electrical & Electronics Engineering,,org_10010,dept_10011
+author_000002,Hüsamettin Bayram,"Independent Scholar, Turkey",2016,Independent Scholar,,,org_10011,
+53f4d483dabfaeedd878255c,Ramazan Sahin,"Gazi University, Faculty of Engineering, Industrial Engineering Department, Turkey",2016,Gazi University,Faculty of Engineering,,org_10012,dept_10012
+53f43765dabfaeb22f47a7b6,Kamran Shafi,"School of Engineering and IT (SEIT), University of New South Wales Canberra, Canberra, ACT 2600, Australia",2017,University of New South Wales Canberra,School of Engineering and IT (SEIT),,org_10013,dept_10013
+53f36644dabfae4b3499b15b,Saber M. Elsayed,"Zagazig University, Zagazig, Egypt",2017,Zagazig University,,,org_10014,
+53f43b20dabfaedf435ad28d,Ruhul A. Sarker,"School of Engineering and IT (SEIT), University of New South Wales Canberra, Canberra, ACT 2600, Australia",2017,University of New South Wales Canberra,School of Engineering and IT (SEIT),,org_10013,dept_10013
+5631431c45cedb3399d40f8d,Michael Ryan,"School of Engineering and IT (SEIT), University of New South Wales Canberra, Canberra, ACT 2600, Australia",2017,University of New South Wales Canberra,School of Engineering and IT (SEIT),,org_10013,dept_10013
+53f47e96dabfaee43ed5143b,Mustafa Göçken,"Engineering and Natural Sciences Faculty, Department of Industrial Engineering, Adana Science and Technology University, Turkey",2017,Adana Science and Technology University,Engineering and Natural Sciences Faculty,,org_10015,dept_10014
+53f43379dabfaeecd6941c1d,Ayse Tugba Dosdogru,"Engineering Faculty, Department of Industrial Engineering, Gaziantep University, Turkey",2017,Gaziantep University,Engineering Faculty,,org_10016,dept_10015
+author_000003,Asli Boru,"Engineering and Natural Sciences Faculty, Department of Industrial Engineering, Adana Science and Technology University, Turkey",2017,Adana Science and Technology University,Engineering and Natural Sciences Faculty,,org_10015,dept_10014
+53f44ae1dabfaeee22a095b3,Faruk Geyik,"Gaziantep, Turkey",2017,Gaziantep,,,org_10017,
+53f4362bdabfaee4dc781567,Z. Caner Taskin,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2017,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+54083cdddabfae450f402ba3,J. Cole Smith,"Clemson Univ, Dept Ind Engn, Clemson, SC 29634 USA",2017,Clemson Univ,Dept Ind Engn,,org_10019,dept_10017
+author_000004,Setra Genyang Wicana,"Department of Computer Engineering, Gazi University, Ankara, Turkey",2017,Gazi University,Department of Computer Engineering,,org_10012,dept_10018
+author_000005,Taha Yasin Ibisoglu,"Department of Computer Engineering, Gazi University, Ankara, Turkey",2017,Gazi University,Department of Computer Engineering,,org_10012,dept_10018
+53f438bcdabfaeb22f48770c,Uraz Yavanoglu,"Department of Computer Engineering, Gazi University, Ankara, Turkey",2017,Gazi University,Department of Computer Engineering,,org_10012,dept_10018
+53f462b5dabfaedf4363752c,Nadin Kökciyan,"Bogazici Univ, Bilgisayar Muhendisligi, TR-34342 Istanbul, Turkey",2017,Bogazici Univ,,,org_10018,
+543162b4dabfae8f29148bb5,Pinar Yolum,"Bogazici Univ, Bilgisayar Muhendisligi, TR-34342 Istanbul, Turkey",2017,Bogazici Univ,,,org_10018,
+author_000006,Ahmet Turan Özdemir,"Electrical and Electronics Engineering Department, Erciyes University, Melikgazi, Kayseri, Turkey",2017,Erciyes University,Electrical and Electronics Engineering Department,,org_10001,dept_10019
+author_000007,Cihan Tunc,"NSF Cloud and Autonomic Computing Center (NSF CAC), The University of Arizona Tucson, Arizona, USA",2017,The University of Arizona Tucson,NSF Cloud and Autonomic Computing Center (NSF CAC),,org_10020,dept_10020
+53f4e9e9dabfaedd74ebb732,Salim Hariri,"NSF Cloud and Autonomic Computing Center (NSF CAC), The University of Arizona Tucson, Arizona, USA",2017,The University of Arizona Tucson,NSF Cloud and Autonomic Computing Center (NSF CAC),,org_10020,dept_10020
+62e49992d9f204418d6c144c,Mohamed Abdel Basset,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Zagazig, Sharqiyah, Egypt",2017,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+6371fbe9ec88d95668c9aa8b,Mai Mohamed,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Zagazig, Sharqiyah, Egypt",2017,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+53f432eedabfaeb22f44dc8b,Yongquan Zhou,"Guangxi Univ Nationalities, Coll Informat Sci & Engn, Nanning, Peoples R China",2017,Guangxi Univ Nationalities,,,org_10021,
+62e48a6cd9f204418d6a15bb,Ibrahim M. Hezam,"Ibb Univ, Dept Comp, Fac Educ, Ibb City, Yemen",2017,Ibb Univ,Dept Comp,,org_10022,dept_10022
+62e49992d9f204418d6c144c,Mohamed Abdel-Basset,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Egypt#TAB#",2018,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+author_000008,Abdel-Naser Hessin,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Egypt#TAB#",2018,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+author_000009,Lila Abdel-Fatah,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Egypt#TAB#",2018,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+53f4568ddabfaedf4360c319,Ilhami Colak,"Gazi Univ, Gazi Elect Machines & Energy Control GEMEC Grp, Tech Educ Fac, Elect Educ Dept, TR-06500 Besevler, Turkey",2011,Gazi Univ,Elect Educ Dept,,org_10023,dept_10024
+562cf31d45cedb3398d0ed7f,Sevki Demirbas,"Gazi Univ, Gazi Elect Machines & Energy Control GEMEC Grp, Tech Educ Fac, Elect Educ Dept, TR-06500 Besevler, Turkey",2011,Gazi Univ,Elect Educ Dept,,org_10023,dept_10024
+548c9b4ddabfaed7b5fa44ed,Seref Sagiroglu,"Gazi Univ, Gazi Elect Machines & Energy Control GEMEC Grp, Tech Educ Fac, Elect Educ Dept, TR-06500 Besevler, Turkey",2011,Gazi Univ,Elect Educ Dept,,org_10023,dept_10024
+53f44bf7dabfaedd74e04fed,Erdal Irmak,"Gazi Univ, Gazi Elect Machines & Energy Control GEMEC Grp, Tech Educ Fac, Elect Educ Dept, TR-06500 Besevler, Turkey",2011,Gazi Univ,Elect Educ Dept,,org_10023,dept_10024
+53f45243dabfaedd74e1db85,Serap Ulusam Seçkiner,"Faculty of Engineering, Department of Industrial Engineering, Gaziantep University, 27310 Gaziantep, Turkey",2008,Gaziantep University,Faculty of Engineering,,org_10016,dept_10025
+53f43253dabfaee43ec04d0c,Mustafa Kurt,"Faculty of Engineering and Architecture, Department of Industrial Engineering, Gazi University, 06570 Maltepe, Ankara, Turkey",2008,Gazi University,Faculty of Engineering and Architecture,,org_10012,dept_10026
+author_000010,John O. Olaifa,"Department of Computer Engineering, Eastern Mediterranean University, Famagusta, N. Cyprus",2016,Eastern Mediterranean University,Department of Computer Engineering,,org_10024,dept_10027
+author_000011,Dogu Arifler,"Dogu Akdeniz Universitesi, Gazimagusa, CY",2016,Dogu Akdeniz Universitesi,,,org_10025,
+62e49992d9f204418d6c144c,Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Zagazig, Egypt",2017,Zagazig Univ,,,org_10005,
+author_000012,Laila A. Shawky,"Zagazig Univ, Zagazig, Egypt",2017,Zagazig Univ,,,org_10005,
+562c409d45cedb3398bcff38,Arun Kumar Sangaiah,"VIT Univ, Vellore, Tamil Nadu, India",2017,VIT Univ,,,org_10026,
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah, Egypt",2018,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+62e49c97d9f204418d6c63a5,Gunasekaran Manogaran,"University of California, Davis, United States",2018,University of California,,,org_10027,
+63721740ec88d95668caaaea,Doaa El-Shahat,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah, Egypt",2018,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+53f42f1ddabfaee0d9b12f8d,Seyedali Mirjalili,"School of Information and Communication Technology, Griffith University, Nathan Campus, Brisbane, QLD 4111, Australia",2018,Griffith University,School of Information and Communication Technology,,org_10028,dept_10028
+62e49992d9f204418d6c144c,Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Sharqiyah 44519, Egypt",2018,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+6371fbe9ec88d95668c9aa8b,Mai Mohamed,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Sharqiyah 44519, Egypt",2018,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+54082eb4dabfae8faa62e0d3,Florentin Smarandache,"Univ New Mexico, Math & Sci Dept, Gallup, NM 87301 USA",2018,Univ New Mexico,Math & Sci Dept,MEXICO,org_10029,dept_10029
+53f786fddabfae9060ac83d1,Victor Chang,"Xian Jiaotong Liverpool Univ, Int Business Sch Suzhou, Suzhou 215123, Peoples R China",2018,Xian Jiaotong Liverpool Univ,,,org_10030,
+54334246dabfaeb4c6ab2062,Türkay Dereli,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,2004,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,,,org_10031,
+53f4545bdabfaee1c0b25870,Adil Baykasoğlu,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,2004,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,,,org_10031,
+author_000013,Berat Yilmaz,"Aselsan AS, Savunma Sistem Teknol Sekt Baskanligi, Ankara, Turkey",2018,Aselsan AS,,,org_10032,
+53f42b4adabfaeb2acfc8abf,Suat Ozdemir,"Gazi Univ, Muhendislik Fak, Bilgisayar Muhendisligi Bolumu, Ankara, Turkey",2018,Gazi Univ,,,org_10023,
+author_000014,Anil Utku,"Gazi Univ, Muhendislik Fak, Bilgisayar Muhendisligi, Ankara, Turkey",2018,Gazi Univ,,,org_10023,
+62e47bf9d9f204418d68a237,Ibrahim Alper Dogru,"Gazi Univ, Teknol Fak, Bilgisayar Muhendisligi, Ankara, Turkey",2018,Gazi Univ,,,org_10023,
+53f446cddabfaefedbb15edd,M. Ali Akcayol,"Gazi Univ, Muhendislik Fak, Bilgisayar Muhendisligi, Ankara, Turkey",2018,Gazi Univ,,,org_10023,
+562d54a545cedb3398dc9aa4,Kemal Özkan,"Eskisehir Osmangazi Univ, Dept Comp Engn, Eskisehir, Turkey",2018,Eskisehir Osmangazi Univ,Dept Comp Engn,,org_10033,dept_10030
+author_000015,Osman Nuri Atak,"Eskisehir Osmangazi Univ, Dept Comp Engn, Eskisehir, Turkey",2018,Eskisehir Osmangazi Univ,Dept Comp Engn,,org_10033,dept_10030
+5631146045cedb3399c87bb2,Sahin Isik,"Eskisehir Osmangazi Univ, Dept Comp Engn, Eskisehir, Turkey",2018,Eskisehir Osmangazi Univ,Dept Comp Engn,,org_10033,dept_10030
+53f4397adabfaec22ba9e632,Onur Güngör,"Huawei Ar Ge Merkezi, Istanbul, Turkey",2018,Huawei Ar Ge Merkezi,,,org_10034,
+53f44a42dabfaee1c0afcba0,Suzan Uskudarli,"Bogazici Univ, Istanbul, Turkey",2018,Bogazici Univ,,,org_10018,
+562d548645cedb3398dc9091,Tunga Gungor,"Bogazici Univ, Istanbul, Turkey",2018,Bogazici Univ,,,org_10018,
+author_000016,Onur Poyraz,"Bogazici Univ, Hesaplamali Bilim & Muhendislik, TR-34352 Istanbul, Turkey",2018,Bogazici Univ,,,org_10018,
+author_000017,M. Burak Kurutmaz,"Bogazici Univ, Bilgisayar Muhendisligi, TR-34352 Istanbul, Turkey",2018,Bogazici Univ,,,org_10018,
+562d546745cedb3398dc8739,A. Taylan Cemgil,"Bogazici Univ, Bilgisayar Muhendisligi, TR-34352 Istanbul, Turkey",2018,Bogazici Univ,,,org_10018,
+author_000018,Sinan Selamoglu,"Borusan ARGE AS, Buyukhanli Plaza Kat 1, TR-34750 Istanbul, Turkey",2018,Borusan ARGE AS,,,org_10035,
+62e4a55cd9f204418d6d0532,Vakkas Uluçay,"Department of Mathematics, Gaziantep University, Gaziantep, Turkey",2018,Gaziantep University,Department of Mathematics,,org_10016,dept_10031
+53f43989dabfaeee229c8782,Irfan Deli,"Muallim Rıfat Faculty of Education, Kilis 7 Aralık University, Kilis, Turkey",2018,Kilis 7 Aralık University,Muallim Rıfat Faculty of Education,,org_10036,dept_10032
+53f459b4dabfaeecd69f7aa0,Mehmet Sahin,"Department of Mathematics, Gaziantep University, Gaziantep, Turkey",2018,Gaziantep University,Department of Mathematics,,org_10016,dept_10031
+53f434dadabfaee02acbc11d,Can Elmar Balas,"Faculty of Engineering and Architecture, Civil Engineering Department, Gazi University, Ankara, Turkey",2005,Gazi University,Faculty of Engineering and Architecture,,org_10012,dept_10026
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Department of Operations Research, Faculty of Computers and Informatics, Zagazig University, Sharqiyah, Egypt",2019,Zagazig University,Department of Operations Research,,org_10014,dept_10033
+62e49c97d9f204418d6c63a5,Gunasekaran Manogaran,"University of California, Davis, United States",2019,University of California,,,org_10027,
+6371fbe9ec88d95668c9aa8b,Mai Mohamed,"Department of Operations Research, Faculty of Computers and Informatics, Zagazig University, Sharqiyah, Egypt",2019,Zagazig University,Department of Operations Research,,org_10014,dept_10033
+53f46233dabfaeb1a7c7d18c,Naveen Chilamkurti,"Department of Computer Science and Computer Engineering, LaTrobe University, Melbourne, Australia",2019,LaTrobe University,Department of Computer Science and Computer Engineering,,org_10037,dept_10034
+53f38ffedabfae4b34a4f224,Cenk Celik,"Eskisehir Osmangazi Univ, Dept Ind Engn, Eskisehir, Turkey",2009,Eskisehir Osmangazi Univ,Dept Ind Engn,,org_10033,dept_10035
+53f451b8dabfaeee22a22bfc,Inci Saricicek,"Eskisehir Osmangazi Univ, Dept Ind Engn, Eskisehir, Turkey",2009,Eskisehir Osmangazi Univ,Dept Ind Engn,,org_10033,dept_10035
+62e499a3d9f204418d6c1a3e,Ahmed A. Ewees,"Damietta Univ, Dept Comp, Dumyat, Egypt",2018,Damietta Univ,Dept Comp,,org_10038,dept_10036
+6372a08bec88d95668d03f42,Mohamed E. Abd Elaziz,"Zagazig Univ, Dept Math, Fac Sci, Zagazig, Egypt",2018,Zagazig Univ,Dept Math,,org_10005,dept_10037
+53f4c691dabfaee57977bc7b,Diego Oliva,"Univ Guadalajara, Dept Ciencias Computac, Guadalajara, Mexico",2018,Univ Guadalajara,Dept Ciencias Computac,,org_10039,dept_10038
+53f43765dabfaeb22f47a761,Merve Astekin,"TUBITAK Informat & Informat Secur Res Ctr TUBITAK, TR-41470 Gebze, Turkey",2019,TUBITAK Informat & Informat Secur Res Ctr TUBITAK,,,org_10040,
+author_000019,Harun Zengin,"Bogazici Univ, Dept Comp Engn, Istanbul, Turkey",2019,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+562c932945cedb3398c67224,Hasan Sözer,"Ozyegin Univ, Dept Comp Sci, Istanbul, Turkey",2019,Ozyegin Univ,Dept Comp Sci,,org_10041,dept_10040
+53f46929dabfaee43ed01be8,I. Demirkol,"Dept. of Comput. Eng., Bogazici Univ., Istanbul, Turkey",2004,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+53f7b4d9dabfae938c6d1c0f,C. Ersoy,,2004,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4545fdabfaee4dc809d1e,M. U. Caglayan,,2004,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f45cbfdabfaedf43622573,H. Delic,,2004,Unknown,Unknown,Unknown,org_10043,dept_10042
+562f561145cedb339961bb5a,Beytüllah Yigit,Corresponding author.,2019,Corresponding author.,,,org_10044,
+53f47a0cdabfaefedbbb9c48,Gürkan Gür,"Zurich University of Applied Sciences ZHAW, Winterthur 8401, Switzerland",2019,Zurich University of Applied Sciences ZHAW,,,org_10045,
+53f432abdabfaeb22f44b2da,Fatih Alagöz,"Department of Computer Engineering, Bogazici University, Istanbul 34342, Turkey",2019,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f42ee9dabfaee0d9b109b8,Bernhard Tellenbach,"Zurich University of Applied Sciences ZHAW, Winterthur 8401, Switzerland",2019,Zurich University of Applied Sciences ZHAW,,,org_10045,
+53f42fcbdabfaee02ac7f2c4,Emel Kizilkaya Aydogan,Erciyes University,2019,Erciyes University,,,org_10001,
+53f4d1d0dabfaeedd877f74a,Yılmaz Delice,"Develi Vocational College, Erciyes University",2019,Develi Vocational College,,,org_10046,
+53f44b55dabfaeee22a0b085,Uğur Özcan,"Department of Industrial Engineering,Gazi University,Ankara,Turkey",2019,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f463c0dabfaee2a1da4500,Cevriye Gencer,Gazi University,2019,Gazi University,,,org_10012,
+562c734945cedb3398c27a6f,Ozkan Bali,Turkish Military Academy,2019,Turkish Military Academy,,,org_10047,
+53f42c3fdabfaec09f10388c,Eren Özceylan,"Department of Industrial Engineering, Gaziantep University, 27310 Gaziantep, Turkey",2017,Gaziantep University,Department of Industrial Engineering,,org_10016,dept_10044
+53f43b01dabfaedd74dccfda,Neslihan Demirel,"Department of International Trade and Logistics, Erciyes University, 38030 Kayseri, Turkey",2017,Erciyes University,Department of International Trade and Logistics,,org_10001,dept_10045
+53f44669dabfaec22bac8456,Cihan Çetinkaya,"Department of Industrial Engineering, Gaziantep University, 27310 Gaziantep, Turkey",2017,Gaziantep University,Department of Industrial Engineering,,org_10016,dept_10044
+author_000020,Eray Demirel,"The General Directorate of State Hydraulic Works, 38060 Kayseri, Turkey",2017,The General Directorate of State Hydraulic Works,,,org_10048,
+author_000021,Deger Ayata,"Bogazici Univ, Elekt Elekt Muhendisligi Bolumu, Istanbul, Turkey",2017,Bogazici Univ,,,org_10018,
+5486a6efdabfae9b40133f8a,Murat Saraclar,"Bogazici Univ, Elekt Elekt Muhendisligi Bolumu, Istanbul, Turkey",2017,Bogazici Univ,,,org_10018,
+53f431fddabfaeb2ac0248a1,Arzucan Ozgur,"Bogazici Univ, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2017,Bogazici Univ,,,org_10018,
+author_000022,Ercan Atam,"Bogazici Univ, Fac Engn, Dept Ind Engn, Istanbul, Turkey",2017,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+562d333045cedb3398d871b9,Max Talanov,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+author_000023,Fail Gafarov,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+53f46447dabfaee2a1da66c2,Jordi Vallverdú,"Universitat Autònoma de Barcelona, Catalonia, Spain",2017,Universitat Autònoma de Barcelona,,,org_10050,
+author_000024,Sergey Ostapenko,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+author_000025,Marat Gazizov,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+562c8cfc45cedb3398c5bbda,Alexander Toschev,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+author_000026,Alexey Leukhin,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+53f452fbdabfaeee22a27776,Salvatore Distefano,"Kazan Federal University, Kazan, Russia",2017,Kazan Federal University,,,org_10049,
+53f469c1dabfaedf43653528,Yaman Barlas,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2018,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000027,Onur Özgün,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2018,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f467eddabfaeee22a5970c,H. Hasan Örkcü,"Gazi University, Department of Statistics, 06500, Ankara, Turkey",2019,Gazi University,Department of Statistics,,org_10012,dept_10046
+62e4958dd9f204418d6b88d4,Volkan Soner Özsoy,"Gazi University, Department of Statistics, 06500, Ankara, Turkey",2019,Gazi University,Department of Statistics,,org_10012,dept_10046
+53f42ccadabfaeb1a7b8283b,Mediha Örkcü,"Gazi University, Department of Mathematics, 06500, Ankara, Turkey",2019,Gazi University,Department of Mathematics,,org_10012,dept_10047
+53f42b04dabfaeb22f3e1ad4,Hasan Bal,"Gazi University, Department of Statistics, 06500, Ankara, Turkey",2019,Gazi University,Department of Statistics,,org_10012,dept_10046
+53f45864dabfaee02ad606e7,Cumhur Yigit Ozcan,"Hacettepe Univ, Dept Comp Engn, TR-06800 Ankara, Turkey",2019,Hacettepe Univ,Dept Comp Engn,,org_10051,dept_10048
+53f42f08dabfaedf4352bf32,Ebru Akcapinar Sezer,"Hacettepe Univ, Dept Comp Engn, TR-06800 Ankara, Turkey",2019,Hacettepe Univ,Dept Comp Engn,,org_10051,dept_10048
+53f434c6dabfaedf43570cef,Murat Haciomeroglu,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f43548dabfaee2a1cdcefb,mufit akyuz,galatasaray university,2012,galatasaray university,,,org_10052,
+53f4336ddabfaeee2298c6d7,t oncan,galatasaray university,2012,galatasaray university,,,org_10052,
+author_000028,idot,bogazici university,2012,bogazici university,,,org_10053,
+author_000029,k alt inodot,galatasaray university,2012,galatasaray university,,,org_10052,
+560a134145cedb33970204a7,nel,galatasaray university,2012,galatasaray university,,,org_10052,
+author_000030,Mohamed Abdel-Baset,"Department of Decision Support, Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah, Egypt",2019,Zagazig University,Department of Decision Support,,org_10014,dept_10050
+53f786fddabfae9060ac83d1,Victor Chang,"IBSS and RIBDA, Xi’an Jiaotong-Liverpool University, Suzhou, China",2019,Xi’an Jiaotong-Liverpool University,,,org_10054,
+62e4a5ebd9f204418d6d4a21,Abduallah Gamal,"Department of Decision Support, Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah, Egypt",2019,Zagazig University,Department of Decision Support,,org_10014,dept_10050
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Zagazig, Egypt",2020,Zagazig Univ,,,org_10005,
+63721740ec88d95668caaaea,Doaa El-Shahat,"Zagazig Univ, Fac Comp & Informat, Zagazig, Egypt",2020,Zagazig Univ,,,org_10005,
+562fd46a45cedb339980d757,Ibrahim El-henawy,"Zagazig Univ, Fac Comp & Informat, Zagazig, Egypt",2020,Zagazig Univ,,,org_10005,
+author_000031,Nada A. Nabeeh,"Mansoura Univ, Fac Comp & Informat Sci, Informat Syst Dept, Mansoura 35516, Egypt",2019,Mansoura Univ,Informat Syst Dept,,org_10055,dept_10051
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Dept Decis Support, Zagazig 44519, Egypt",2019,Zagazig Univ,Dept Decis Support,,org_10005,dept_10052
+53f43da7dabfaee4dc7b9f2f,Haitham A. El-Ghareeb,"Mansoura Univ, Fac Comp & Informat Sci, Informat Syst Dept, Mansoura 35516, Egypt",2019,Mansoura Univ,Informat Syst Dept,,org_10055,dept_10051
+author_000032,Ahmed Aboelfetouh,"Mansoura Univ, Fac Comp & Informat Sci, Informat Syst Dept, Mansoura 35516, Egypt",2019,Mansoura Univ,Informat Syst Dept,,org_10055,dept_10051
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Sharqiyah 44159, Egypt",2019,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+6372d58fec88d95668d27008,Rehab Mohamed,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Sharqiyah 44159, Egypt",2019,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+author_000033,Abd El-Nasser H. Zaied,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Sharqiyah 44159, Egypt",2019,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+54082eb4dabfae8faa62e0d3,Florentin Smarandache,"Univ New Mexico, Math & Sci Dept, Gallup, NM 87301 USA",2019,Univ New Mexico,Math & Sci Dept,MEXICO,org_10029,dept_10029
+53f43a82dabfaedf435a651f, Khalid A. Eldrandaly,"Zagazig Univ, Fac Comp & Informat, Dept Informat Syst, Shargiyah, Egypt",2019,Zagazig Univ,Dept Informat Syst,,org_10005,dept_10006
+62e49992d9f204418d6c144c, Mohamed Abdel-Basset,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Shargiyah, Egypt",2019,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+6371f795ec88d95668c9848e, Laila Abdel-Fatah,"Zagazig Univ, Fac Comp & Informat, Dept Operat Res, Shargiyah, Egypt",2019,Zagazig Univ,Dept Operat Res,,org_10005,dept_10021
+author_000034,Prabhat R. Singh,"School of Computer Science, Wuhan University of Technology, Wuhan, China",2019,Wuhan University of Technology,School of Computer Science,,org_10056,dept_10053
+author_000035,Mohamed Abd El Aziz,"Department of mathematics, Faculty of Science, Zagazig University, 44519 Zagazig, Egypt",2019,Zagazig University,Department of mathematics,,org_10014,dept_10054
+542ac137dabfae646d585396,Shengwu Xiong,"School of Computer Science, Wuhan University of Technology, Wuhan, China",2019,Wuhan University of Technology,School of Computer Science,,org_10056,dept_10053
+author_000036,Metehan Guzel,"Gazi Univ, Grad Sch Nat & Appl Sci, Dept Comp Engn, Ankara, Turkey",2020,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+62e4beb2d9f204418d71b9af,Ibrahim Kok,"Gazi Univ, Informat Inst, Dept Comp Sci, Ankara, Turkey",2020,Gazi Univ,Dept Comp Sci,,org_10023,dept_10055
+53f435b1dabfaec22ba7b963,Diyar Akay,"Gazi Univ, Dept Ind Engn, Fac Engn, Ankara, Turkey",2020,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f42b4adabfaeb2acfc8abf,Suat Ozdemir,"Gazi Univ, Dept Comp Engn, Fac Engn, TR-06570 Ankara, Turkey",2020,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f426bedabfaeb22f3c73db,A. Murat Yagci,"Bogazici Univ, Dept Comp Engn, TR-32342 Istanbul, Turkey",2020,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f47134dabfaee4dc879026,Tevfik Aytekin,"Bahcesehir Univ, Dept Comp Engn, Ciragan Caddesi 4-6, TR-34353 Istanbul, Turkey",2020,Bahcesehir Univ,Dept Comp Engn,,org_10057,dept_10057
+53f42e16dabfaec09f11dc1a,Fikret S. Gurgen,"Bogazici Univ, Dept Comp Engn, TR-32342 Istanbul, Turkey",2020,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+author_000037,A. Tamer Ünal,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2020,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f4390edabfaee2a1d0029b,Semra Ağralı,"MEF Univ, Dept Ind Engn, Istanbul, Turkey",2020,MEF Univ,Dept Ind Engn,,org_10058,dept_10058
+53f4362bdabfaee4dc781567,Z. Caner Taşkın,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2020,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000038,M. Asli Aydin,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2020,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000039,Z. Caner Taskin,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2020,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000040,Beyza BAGIR¨OZ,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+author_000041,Metehan G¨UZEL,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f438bcdabfaeb22f48770c,Uraz YAVANOGLU,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f42b4adabfaeb2acfc8abf,Suat ¨OZDEMIR,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+5448785ddabfae87b7e2b6cd,Fabiano Dalpiaz,"Utrecht University, Utrecht, The Netherlands",2019,Utrecht University,,,org_10059,
+62e4a539d9f204418d6cf0fe,Davide Dell'Anna,"Utrecht University, Utrecht, The Netherlands",2019,Utrecht University,,,org_10059,
+562d3bc645cedb3398d9720a,Fatma Basak Aydemir,"Bogaziçi University, Istanbul, Turkey",2019,Bogaziçi University,,,org_10060,
+author_000042,Sercan Çevikol,"Bogaziçi University, Istanbul, Turkey",2019,Bogaziçi University,,,org_10060,
+5405e960dabfae450f3e0720,Mehmet Alper Sofuoğlu,"Mechanical Engineering Department, Eskişehir Osmangazi University, Eskisehir, Turkey",2020,Eskişehir Osmangazi University,Mechanical Engineering Department,,org_10061,dept_10059
+562d543b45cedb3398dc7b9f,Begum Mutlu,"Gazi Univ, Dept Comp Engn, TR-06570 Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+author_000043,Hakan A. Nefeslioglu,"Hacettepe Univ, Dept Geol Engn, TR-06800 Ankara, Turkey",2019,Hacettepe Univ,Dept Geol Engn,,org_10051,dept_10060
+53f446cddabfaefedbb15edd,M. Ali Akcayol,"Gazi Univ, Dept Comp Engn, TR-06570 Ankara, Turkey",2019,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+54333b6bdabfaeb54217ddbc,Candan Gokceoglu,"Hacettepe Univ, Dept Geol Engn, TR-06800 Ankara, Turkey",2019,Hacettepe Univ,Dept Geol Engn,,org_10051,dept_10060
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2008,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f439efdabfaee0d9b85022,Tolunay Göçken,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2008,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f42c71dabfaec09f106cab,Mohamed Abd Elaziz,"Zagazig Univ, Fac Sci, Dept Math, Zagazig, Egypt",2020,Zagazig Univ,Dept Math,,org_10005,dept_10037
+author_000044,Uddalok Sarkar,"Jadavpur Univ, Dept Elect Engn, UG IV, Kolkata, India",2020,Jadavpur Univ,Dept Elect Engn,,org_10063,dept_10062
+author_000045,Sayan Nag,"Jadavpur Univ, Dept Elect Engn, UG IV, Kolkata, India",2020,Jadavpur Univ,Dept Elect Engn,,org_10063,dept_10062
+562c757e45cedb3398c2afa1,Salvador Hinojosa,"Univ Guadalajara, Dept Ciencias Computac, CUCEI Av Revoluc 1500, Guadalajara, Jal, Mexico",2020,Univ Guadalajara,Dept Ciencias Computac,,org_10039,dept_10038
+53f4c691dabfaee57977bc7b,Diego Oliva,"Univ Guadalajara, Dept Ciencias Computac, CUCEI Av Revoluc 1500, Guadalajara, Jal, Mexico",2020,Univ Guadalajara,Dept Ciencias Computac,,org_10039,dept_10038
+53f432c0dabfaee0d9b409f7,Brain Leke-Betechuoh,"Univ Witwatersrand, Dept Elect Engn, Johannesburg, South Africa",2006,Univ Witwatersrand,Dept Elect Engn,,org_10064,dept_10063
+54843950dabfae8a11fb1f3f,Tshilidzi Marwala,"Univ Witwatersrand, Dept Elect Engn, Control Res Grp, Johannesburg, South Africa",2006,Univ Witwatersrand,Dept Elect Engn,,org_10064,dept_10063
+53f4395fdabfaeecd697ae40,Taryn Tim,"Univ Witwatersrand, Dept Elect Engn, Johannesburg, South Africa",2006,Univ Witwatersrand,Dept Elect Engn,,org_10064,dept_10063
+53f44c88dabfaee4dc7ea27c,Monica Lagazio,"Univ Kent, Canterbury CT2 7NZ, Kent, England",2006,Univ Kent,,,org_10065,
+62e4a560d9f204418d6d07dd,Mohamed Abdel-Basset,"Faculty of Computers and Informatics, Zagazig University, Zagazig, 44519, Egypt",2020,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+63721740ec88d95668caaaea,Doaa El-Shahat,"Faculty of Computers and Informatics, Zagazig University, Zagazig, 44519, Egypt",2020,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+54484da3dabfae87b7e038be,Kalyanmoy Deb,"Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI, 48824, USA",2020,Michigan State University,Department of Electrical and Computer Engineering,,org_10066,dept_10064
+author_000046,Mohamed Abouhawwash,"Department of Electrical and Computer Engineering, Michigan State University, East Lansing, MI, 48824, USA",2020,Michigan State University,Department of Electrical and Computer Engineering,,org_10066,dept_10064
+53f43d6ddabfaec09f1b38de,Muzaffer Kapanoglu,"Department of Industrial Engineering, Osmangazi University, Eskisehir, Turkey",2006,Osmangazi University,Department of Industrial Engineering,,org_10004,dept_10065
+53f43b18dabfaeb22f49e976,Fehime Utkan,"Department of Industrial Engineering, Anadolu University, Eskisehir, Turkey",2006,Anadolu University,Department of Industrial Engineering,,org_10067,dept_10066
+author_000047,Salih Sevgican,"Department of Computer Engineering, NETLAB, Bogazici University, Istanbul 34342, Turkey",2020,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+author_000048,Meriç Turan,"Department of Computer Engineering, NETLAB, Bogazici University, Istanbul 34342, Turkey",2020,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+author_000049,Kerim Gökarslan,"Department of Computer Engineering, NETLAB, Bogazici University, Istanbul 34342, Turkey",2020,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f3a300dabfae4b34ac628c,H. Birkan Yilmaz,"Department of Computer Engineering, NETLAB, Bogazici University, Istanbul 34342, Turkey",2020,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f832b8dabfae9467ddd383,Tuna Tugcu,"Department of Computer Engineering, NETLAB, Bogazici University, Istanbul 34342, Turkey",2020,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2013,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f4ce6fdabfaeed1ff81980,Vahit Kaplanoglu,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2013,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f4ce33dabfaeedd077b852,Zeynep D. U. Durmusoglu,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2013,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+author_000050,Mohammed Madi,"Hasan Kalyoncu Univ, Dept Comp Engn, Gaziantep, Turkey",2020,Hasan Kalyoncu Univ,Dept Comp Engn,,org_10068,dept_10067
+author_000051,Fidaa Jarghon,"Univ Utara Malaysia, Sch Comp, Sintok, Kedah, Malaysia",2020,Univ Utara Malaysia,,MALAYSIA,org_10069,
+62e484f9d9f204418d6972d7,Yousef Fazea,"Univ Utara Malaysia, Sch Comp, Sintok, Kedah, Malaysia",2020,Univ Utara Malaysia,,MALAYSIA,org_10069,
+author_000052,Omar Almomani,"World Islamic Sci & Educ Univ, Comp Network & Informat Syst Dept, Amman, Jordan",2020,World Islamic Sci & Educ Univ,Comp Network & Informat Syst Dept,,org_10070,dept_10068
+author_000053,Adeeb Saaidah,"World Islamic Sci & Educ Univ, Comp Network & Informat Syst Dept, Amman, Jordan",2020,World Islamic Sci & Educ Univ,Comp Network & Informat Syst Dept,,org_10070,dept_10068
+author_000054,Serkan Kalay,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2021,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000055,Z. Caner Taşkın,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2021,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+author_000056,Ahmet Aktas,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2020,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f4314fdabfaeb2ac01b953,Serhat Aydin,"Natl Def Univ, Air Force Acad, Dept Ind Engn, Istanbul, Turkey",2020,Natl Def Univ,Dept Ind Engn,,org_10071,dept_10069
+561998d645ce1e596440c375,Mehmet Kabak,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2020,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+author_000057,Sena Aydoğan,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2021,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f47581dabfaee02add0872,Gül E. Okudan Kremer,"Iowa State Univ, Dept Ind & Mfg Syst Engn, Ames, IA 50011 USA",2021,Iowa State Univ,Dept Ind & Mfg Syst Engn,,org_10072,dept_10070
+53f435b1dabfaec22ba7b963,Diyar Akay,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2021,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f4324bdabfaee02ac9f099,M. J. Magazine,,1975,Unknown,Unknown,Unknown,org_10043,dept_10042
+5440bf58dabfae805a6f08aa,G. L. Nemhauser,,1975,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f44dc5dabfaee4dc7eeeb6,L. E. Trotter,,1975,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000058,Faruk Serin,"Computer Engineering, Gaziantep University, Gaziantep, Turkey",2021,Gaziantep University,Computer Engineering,,org_10016,dept_10071
+author_000059,Süleyman Mete,"Industrial Engineering, Gaziantep University, Gaziantep, Turkey",2021,Gaziantep University,Industrial Engineering,,org_10016,dept_10072
+author_000060,Eren Özceylan,"Industrial Engineering, Gaziantep University, Gaziantep, Turkey",2021,Gaziantep University,Industrial Engineering,,org_10016,dept_10072
+53f42c71dabfaec09f106cab,Mohamed Abd Elaziz,"Department of Mathematics, Faculty of Science, Zagazig University, Zagazig 44519, Egypt",2021,Zagazig University,Department of Mathematics,,org_10014,dept_10073
+62e4bf39d9f204418d71f5d3,Laith Abualigah,"Faculty of Computer Sciences and Informatics, Amman Arab University, Amman 11953, Jordan",2021,Amman Arab University,Faculty of Computer Sciences and Informatics,,org_10073,dept_10074
+62e4b6b2d9f204418d6f3279,Ibrahim Attiya,"Department of Mathematics, Faculty of Science, Zagazig University, Zagazig 44519, Egypt",2021,Zagazig University,Department of Mathematics,,org_10014,dept_10073
+author_000061,Marcella Scoczynski Ribeiro Martins,"UTFPR, Brazil",2021,UTFPR,,,org_10074,
+author_000062,Diego Oliva,"Universidad de Guadalajara, Mexico",2021,Universidad de Guadalajara,,,org_10075,
+author_000063,Erick Rodríguez-Esparza,"University of Deusto, Spain",2021,University of Deusto,,,org_10076,
+53f4320bdabfaec22ba53a56,Myriam Regattieri Delgado,"UTFPR, Brazil",2021,UTFPR,,,org_10074,
+53f45858dabfaedf43613197,Ricardo Lüders,"UTFPR, Brazil",2021,UTFPR,,,org_10074,
+author_000064,Mohamed El Yafrani,"Aalborg University, Denmark",2021,Aalborg University,,,org_10077,
+author_000065,Luiz Ledo,"UTFPR, Brazil",2021,UTFPR,,,org_10074,
+6372a08bec88d95668d03f42,Mohamed E. Abd Elaziz,"Zagazig University, Egypt",2021,Zagazig University,,,org_10014,
+author_000066,Marco Peréz-Cisnero,"Universidad de Guadalajara, Mexico",2021,Universidad de Guadalajara,,,org_10075,
+53f42f85dabfaee43ebe052c,Rabun Kosar,"NETLAB, Department of Computer Engineering, Bogazici University, Istanbul 34342, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f3511ddabfae4b34947f75,Cem Ersoy,"NETLAB, Department of Computer Engineering, Bogazici University, Istanbul 34342, Turkey",2012,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+62e4beb2d9f204418d71b9af,Ibrahim Kok,"Gazi Univ, Dept Comp Sci, Ankara, Turkey",2017,Gazi Univ,Dept Comp Sci,,org_10023,dept_10055
+author_000067,Mehmet Ulvi Simsek,"Gazi Univ, Dept Comp Sci, Ankara, Turkey",2017,Gazi Univ,Dept Comp Sci,,org_10023,dept_10055
+53f42b4adabfaeb2acfc8abf,Suat Ozdemir,"Gazi Univ, Dept Comp Sci, Ankara, Turkey",2017,Gazi Univ,Dept Comp Sci,,org_10023,dept_10055
+author_000068,Mohamed Abd Elaziz,"Zagazig Univ, Dept Math, Fac Sci, Zagazig 44519, Egypt",2021,Zagazig Univ,Dept Math,,org_10005,dept_10037
+62e4bf39d9f204418d71f5d3,Laith Abualigah,"Amman Arab Univ, Fac Comp Sci & Informat, Amman 11953, Jordan",2021,Amman Arab Univ,,,org_10078,
+6372f499ec88d95668d38717,Rehab Ali Ibrahim,"Zagazig Univ, Dept Math, Fac Sci, Zagazig 44519, Egypt",2021,Zagazig Univ,Dept Math,,org_10005,dept_10037
+62e4b6b2d9f204418d6f3279,Ibrahim Attiya,"Zagazig Univ, Dept Math, Fac Sci, Zagazig 44519, Egypt",2021,Zagazig Univ,Dept Math,,org_10005,dept_10037
+63733ce1ec88d95668d626dc,Serhat Aydin,"Natl Def Univ, Air Force Acad, Ind Engn Dept, TR-34149 Istanbul, Turkey",2022,Natl Def Univ,Ind Engn Dept,,org_10071,dept_10075
+6329262530241ae3e5af0aae,Mehmet Yörükoglu,"Natl Def Univ, Air Force Acad, Ind Engn Dept, TR-34149 Istanbul, Turkey",2022,Natl Def Univ,Ind Engn Dept,,org_10071,dept_10075
+author_000069,Mehmet Kabak,"Gazi Univ, Ind Engn Dept, Ankara, Cankaya, Turkey",2022,Gazi Univ,Ind Engn Dept,,org_10023,dept_10076
+author_000070,Murat Sahin,"Design Department, Roketsan CO. TFS Mechatronics Design, Ankara, Turkey",2017,Design Department,Design Department,,org_10079,dept_10077
+author_000071,Merve Tosun,"Engineering Department, Gazi University Computer Engineering, Ankara, Turkey",2017,Gazi University Computer Engineering,Engineering Department,,org_10080,dept_10078
+author_000072,F. Selcen Sahin,"Ministry of Health, Database Management, Computing Department, Ankara, Turkey",2017,Ministry of Health,Computing Department,,org_10081,dept_10079
+author_000073,Jamilya Nurgazina,"St Polten Univ Appl Sci, Matthias Corvinus Str 15, A-3100 St Polten, Austria",2021,St Polten Univ Appl Sci,,,org_10082,
+author_000074,Thomas Felberbauer,"St Polten Univ Appl Sci, Matthias Corvinus Str 15, A-3100 St Polten, Austria",2021,St Polten Univ Appl Sci,,,org_10082,
+author_000075,Bernward Asprion,"St Polten Univ Appl Sci, Matthias Corvinus Str 15, A-3100 St Polten, Austria",2021,St Polten Univ Appl Sci,,,org_10082,
+author_000076,Pavan Pinnamaraju,"St Polten Univ Appl Sci, Matthias Corvinus Str 15, A-3100 St Polten, Austria",2021,St Polten Univ Appl Sci,,,org_10082,
+author_000077,Shaaban M. Shaaban,"Menoufia Univ, Fac Engn, Dept Engn Basic Sci, Shibin Al Kawm 32511, Egypt",2022,Menoufia Univ,Dept Engn Basic Sci,,org_10083,dept_10080
+author_000078,Yehya Mesalam,"Zagazig Univ, Fac Engn, Ind Engn Dept, Zagazig 44519, Egypt",2022,Zagazig Univ,Ind Engn Dept,,org_10005,dept_10081
+author_000079,Abduallah Gamal,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah 44519, Egypt",2022,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+author_000080,Mohamed Abdel-Basset,"Faculty of Computers and Informatics, Zagazig University, Zagazig, Sharqiyah 44519, Egypt",2022,Zagazig University,Faculty of Computers and Informatics,,org_10014,dept_10023
+562cf63345cedb3398d12e7f,Ripon K Chakrabortty,"Capability Systems Centre, School of Engineering and IT, UNSW Canberra, Egypt",2022,Capability Systems Centre,Capability Systems Centre,,org_10084,dept_10082
+author_000081,Asli Sencer,"Bogazici Univ, Dept Management Informat Syst, Hisar Campus, TR-34342 Bebek, Turkey",2022,Bogazici Univ,Dept Management Informat Syst,,org_10018,dept_10083
+author_000082,Adnan Karaismailoglu,"Bogazici Univ, Dept Management Informat Syst, Istanbul, Turkey",2022,Bogazici Univ,Dept Management Informat Syst,,org_10018,dept_10083
+6371e470467e389693830f67,f gazi,"Advanced Technology Development Centre, Indian Institute of Technology Kharagpur, Kharagpur, India",2022,Indian Institute of Technology Kharagpur,Advanced Technology Development Centre,,org_10085,dept_10084
+63808160fc451b2d602c03b1,n ahmed,"Department of Computer Science and Engineering, Indian Institute of Technology Kharagpur, Kharagpur, India",2022,Indian Institute of Technology Kharagpur,Department of Computer Science and Engineering,,org_10085,dept_10085
+5487cc78dabfaed7b5fa32db,s misra,"Department of Computer Science and Engineering, Indian Institute of Technology Kharagpur, Kharagpur, India",2022,Indian Institute of Technology Kharagpur,Department of Computer Science and Engineering,,org_10085,dept_10085
+63808160fc451b2d602c03b2,mk tiwari,"School of Water Resources, Indian Institute of Technology Kharagpur, Kharagpur, India",2022,Indian Institute of Technology Kharagpur,School of Water Resources,,org_10085,dept_10086
+author_000083,Shafique Ur Rehman,"ILMA Univ, Business Adm, Karachi, Pakistan",2022,ILMA Univ,,,org_10086,
+author_000084,Stefano Bresciani,"Univ Turin, Dept Management, Turin, Italy",2022,Univ Turin,Dept Management,,org_10087,dept_10087
+author_000085,Khurram Ashfaq,"Govt Coll Univ, Coll Commerce, Faisalabad, Pakistan",2022,Govt Coll Univ,,,org_10088,
+author_000086,Gazi Mahabubul Alam,"Univ Putra Malaysia, Dept Fdn Educ, Fac Educ Studies, Serdang, Malaysia",2022,Univ Putra Malaysia,Dept Fdn Educ,MALAYSIA,org_10089,dept_10088
+author_000087,Mustafa Agdas,"Gazi Univ, Dept Ind Engn, Ankara, Turkey",2022,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+author_000088,Cevriye Gencer,"Gazi Univ, Dept Ind Engn, Ankara, Turkey",2022,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+author_000089,Serap Ulusam Seckiner,"Current address: Gaziantep University, Faculty of Engineering, Department of Industrial Engineering, Gaziantep 27310, Şehitkamil, Turkey.",2022,Current address: Gaziantep University,Faculty of Engineering,,org_10090,dept_10089
+author_000090,Ali Koc,"Current address: Gaziantep University, Faculty of Engineering, Department of Industrial Engineering, Gaziantep 27310, Şehitkamil, Turkey.",2022,Current address: Gaziantep University,Faculty of Engineering,,org_10090,dept_10089
+author_000091,Muhammet Deveci,"Royal School of Mines, Imperial College London, London SW7 2AZ, UK",2022,Imperial College London,Royal School of Mines,,org_10091,dept_10090
+author_000092,Dragan Pamucar,"Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, 11000 Belgrade, Serbia",2022,University of Belgrade,Department of Operations Research and Statistics,,org_10092,dept_10091
+author_000093,Ilgin Gokasar,"Department of Civil Engineering, Bogazici University, 34342 Bebek, Istanbul, Turkey",2022,Bogazici University,Department of Civil Engineering,,org_10000,dept_10092
+53f46919dabfaedf43650cc9,Dursun Delen,"Department of Management Science and Information Systems, Spears School of Business, Oklahoma State University, Stillwater, 74078, OK, USA",2022,Oklahoma State University,Department of Management Science and Information Systems,,org_10093,dept_10093
+author_000094,Luis Martínez,"Department of Computer Science, University of Jaen, Jaen, Spain",2022,University of Jaen,Department of Computer Science,,org_10094,dept_10094
+53f43fb8dabfaefedbb03479,Gülçİn BüyüKözkan,Industrial Engineering Department Galatasaray University 80840 Istanbul Turkey,2004,Industrial Engineering Department Galatasaray University 80840 Istanbul Turkey,,,org_10095,
+54334246dabfaeb4c6ab2062,Türkay Derelİ,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,2004,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,,,org_10031,
+53f4545bdabfaee1c0b25870,Adİl Baykasoğlu,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,2004,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,,,org_10031,
+56317e0045cedb3399e296f9,Olcay Taner Yildiz,"Dept. of Comput. Eng., Bogazici Univ., Istanbul",2001,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+53f48dc8dabfaea7cd1d44d8,Ethem Alpaydin,"Bogazici Univ, Dept Comp Engn, TR-80815 Bebek, Turkey",2001,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+author_000095,Baher Elezbawy,"Syreon Middle East, Alexandria, Egypt. baher.elezbawy@syreon.eu.",2022,Syreon Middle East,,,org_10096,
+author_000096,Ahmad Nader Fasseeh,"Faculty of Social Sciences, Eötvös Loránd University, Budapest, Hungary.",2022,Eötvös Loránd University,Faculty of Social Sciences,,org_10097,dept_10095
+author_000097,Bertalan Németh,"Syreon Research Institute, Budapest, Hungary.",2022,Syreon Research Institute,,,org_10098,
+author_000098,Mary Gamal,"The Egyptian Authority for Unified Procurement, Medical Supply, and Technology Management, Cairo, Egypt.",2022,The Egyptian Authority for Unified Procurement,and Technology Management,EGYPT,org_10099,dept_10096
+author_000099,Mariam Eldebeiky,"The Egyptian Authority for Unified Procurement, Medical Supply, and Technology Management, Cairo, Egypt.",2022,The Egyptian Authority for Unified Procurement,and Technology Management,EGYPT,org_10099,dept_10096
+author_000100,Remonda Refaat,"The Egyptian Authority for Unified Procurement, Medical Supply, and Technology Management, Cairo, Egypt.",2022,The Egyptian Authority for Unified Procurement,and Technology Management,EGYPT,org_10099,dept_10096
+author_000101,Amr Taha,"The Egyptian Authority for Unified Procurement, Medical Supply, and Technology Management, Cairo, Egypt.",2022,The Egyptian Authority for Unified Procurement,and Technology Management,EGYPT,org_10099,dept_10096
+author_000102,Shimaa Rabiea,"Ministry of Health and Population, Cairo, Egypt.",2022,Ministry of Health and Population,,,org_10100,
+author_000103,Marwa Abdallah,"Suez Canal University Hospital, Ismailia, Egypt.",2022,Suez Canal University Hospital,,,org_10101,
+author_000104,Soha Ramadan,"Zagazig University, Zagazig, Egypt.",2022,Zagazig University,,,org_10014,
+author_000105,Hasnaa Noaman,"Health Insurance Organization, Cairo, Egypt.",2022,Health Insurance Organization,,,org_10102,
+author_000106,Amany Bahaa Eldin,"Health Insurance Organization, Cairo, Egypt.",2022,Health Insurance Organization,,,org_10102,
+author_000107,Hossam Mostafa,"Ministry of Health and Population, Cairo, Egypt.",2022,Ministry of Health and Population,,,org_10100,
+author_000108,Sara Nouh,"The Egyptian Authority for Unified Procurement, Medical Supply, and Technology Management, Cairo, Egypt.",2022,The Egyptian Authority for Unified Procurement,and Technology Management,EGYPT,org_10099,dept_10096
+author_000109,Asmaa Zaki,"The General Authority of Health care, Cairo, Egypt.",2022,The General Authority of Health care,,,org_10103,
+author_000110,Mohamed Abdelrahman,"Egyptian Drug Authority, Cairo, Egypt.",2022,Egyptian Drug Authority,,EGYPT,org_10104,
+author_000111,Sherif Abaza,"Syreon Middle East, Cairo, Egypt.",2022,Syreon Middle East,,,org_10096,
+author_000112,Zoltàn Kalò,"Center for Health Technology Assessment, Semmelweis University, Budapest, Hungary.",2022,Semmelweis University,Center for Health Technology Assessment,,org_10105,dept_10097
+author_000113,Deren Dogan,"Graduate School of Natural and Applied Science, Atilim University, Ankara, Turkey",2022,Atilim University,Graduate School of Natural and Applied Science,,org_10106,dept_10098
+author_000114,Yaser Dalveren,"Department of Avionics, Atilim University, Ankara, Turkey",2022,Atilim University,Department of Avionics,,org_10106,dept_10099
+author_000115,Ali Kara,"Department of Electrical and Electronics Engineering, Gazi University, Ankara, Turkey",2022,Gazi University,Department of Electrical and Electronics Engineering,,org_10012,dept_10100
+53f433afdabfaee4dc767cdb,OLCAY TANER YILDIZ,"Bogazici Univ, Dept Comp Engn, TR-34342 Istanbul, Turkey",2000,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f48dc8dabfaea7cd1d44d8,Ethem Alpaydin,"Bogazici Univ, Dept Comp Engn, TR-34342 Istanbul, Turkey",2000,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f43a42dabfaeecd6983052,Tamer Eren,"Department of Industrial Engineering, Faculty of Engineering, Kırıkkale University, 71450 Kırıkkale, Turkey",2006,Kırıkkale University,Department of Industrial Engineering,,org_10107,dept_10101
+53f31de5dabfae9a84444d44,Ertan Güner,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Gazi University, 06570 Maltepe, Ankara, Turkey",2006,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42bbddabfaedf434fd629,Ahmet Ünveren,"Computer Engineering Dept, Eastern Mediterranean University, Gazimağusa, T.R.N.C. Mersin 10, TURKEY",2004,Eastern Mediterranean University,Computer Engineering Dept,,org_10024,dept_10102
+53f32afbdabfae9a8448d1c4,Adnan Acan,"Department of Computer Engineering, Eastern Mediterranean University, Gazimagusa, TRNC, Mersin 10, Turkey",2004,Eastern Mediterranean University,Department of Computer Engineering,,org_10024,dept_10027
+53f3628ddabfae4b3498cc23,Burak Turhan,"Bogazici University, Department of Computer Engineering, 34342 Bebek, Istanbul, Turkey. turhanb@boun.edu.tr",2007,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f43a49dabfaeee229cf8a3,Onur Kutlubay,"Bogazici University, Department of Computer Engineering, 34342 Bebek, Istanbul, Turkey. kutlubay@cmpe.boun.edu.tr",2007,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f4347bdabfaee1c0a8b986,Mustafa Yurdakul,"Department of Mechanical Engineering, Faculty of Engineering and Architecture, Gazi University, 06570 Maltepe, Ankara, Turkey",2004,Gazi University,Department of Mechanical Engineering,,org_10012,dept_10103
+53f43240dabfaee43ec03f1d,Nicholas G. Odrey,"Department of Industrial and Systems Engineering, Mohler Laboratory, 200 West Packer Avenue, Lehigh University, Bethlehem, PA 18015-1582, USA",2004,Lehigh University,Department of Industrial and Systems Engineering,,org_10108,dept_10104
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Department of Industrial Engineering, Gazi University, Turkey",2009,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+54329392dabfaeb4c6a8f58f,Mitsuo Gen,"Graduate School of Information, Production and Systems, Waseda University, Japan",2009,Waseda University,Graduate School of Information,,org_10109,dept_10105
+53f55c18dabfae4e4ff80625,Lin Lin,"Graduate School of Information, Production and Systems, Waseda University, Japan",2009,Waseda University,Graduate School of Information,,org_10109,dept_10105
+53f43202dabfaee4dc7542ef,Ismail Karaoglan,"Department of Industrial Engineering, Selcuk University, Turkey",2009,Selcuk University,Department of Industrial Engineering,,org_10110,dept_10106
+53f469c1dabfaedf43653528,Yaman Barlas,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2011,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f44432dabfaee4dc7c8503,Baris Gunduz,"Ford Otosan, Golcuk, Kocaeli, Turkey",2011,Ford Otosan,,,org_10111,
+author_000116,Zülal Gügör,Corresponding author,2000,Corresponding author,,,org_10112,
+53f4331fdabfaeecd693deb9,Feyzan Arikan,"Industrial Engineering Department, Gazi University, Maltepe, 06570, Ankara, Turkey",2000,Gazi University,Industrial Engineering Department,,org_10012,dept_10107
+53f42f29dabfaedd74d4d75e,Suat Özdemir,"Department of Computer Engineering, Gazi University, Ankara, Turkey",2013,Gazi University,Department of Computer Engineering,,org_10012,dept_10018
+53f43aa2dabfaeb22f499acb,Bara'a A. Attea,"Department of Computer Science, Baghdad University, Baghdad, Iraq",2013,Baghdad University,Department of Computer Science,,org_10113,dept_10108
+53f436ebdabfaeb2ac0578f5,Önder A. Khalil,"Department of Computer Science, Gazi University, Ankara, Turkey",2013,Gazi University,Department of Computer Science,,org_10012,dept_10109
+53f45d53dabfaefedbb6842e,Hakan Işık,"Selçuk University Department of Electronic and Computer Education, Technical Education Faculty Konya Turkey",2010,Selçuk University Department of Electronic and Computer Education,Technical Education Faculty Konya Turkey,,org_10114,dept_10110
+53f4360adabfaec22ba7e63e,Esra Saraçoğlu,"Selçuk University Department of Electronic and Computer Education, Technical Education Faculty Konya Turkey",2010,Selçuk University Department of Electronic and Computer Education,Technical Education Faculty Konya Turkey,,org_10114,dept_10110
+53f443d2dabfaee1c0ae283b,Hüseyin Harmanci,"Selçuk University Department of Electronic and Computer Education, Technical Education Faculty Konya Turkey",2010,Selçuk University Department of Electronic and Computer Education,Technical Education Faculty Konya Turkey,,org_10114,dept_10110
+53f35089dabfae4b349458ba,Inan Güler,"Gazi University Department of Electronic and Computer Technology, Technical Education Faculty Ankara Turkey",2010,Gazi University Department of Electronic and Computer Technology,Technical Education Faculty Ankara Turkey,,org_10115,dept_10111
+53f43077dabfaee4dc7404ab,Inci Sariçiçek,"Eskişehir Osmangazi University, Department of industrial Engineering, Eskişehir, Turkey",2007,Eskişehir Osmangazi University,Department of industrial Engineering,,org_10061,dept_10112
+53f452f8dabfaee1c0b1fd45,Nihat Yüzügüllü,"Eskişehir Osmangazi University, Department of industrial Engineering, Eskişehir, Turkey",2007,Eskişehir Osmangazi University,Department of industrial Engineering,,org_10061,dept_10112
+53f447c8dabfaee1c0af2218,Bilge Atasoy,"Bogazici University Industrial Engineering Department, Bebek, 34342 Istanbul, Turkey",2012,Bogazici University Industrial Engineering Department,,,org_10116,
+53f4b3cedabfaedce5647e41,Refik Güllü,"Bogazici University Industrial Engineering Department, Bebek, 34342 Istanbul, Turkey",2012,Bogazici University Industrial Engineering Department,,,org_10116,
+53f43a27dabfaedf435a23ee,Tarkan Tan,"School of Industrial Engineering, Eindhoven University of Technology, The Netherlands",2012,Eindhoven University of Technology,School of Industrial Engineering,,org_10117,dept_10113
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Gazi University, Turkey",2002,Gazi University,,,org_10012,
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Gazi University, Turkey",2002,Gazi University,,,org_10012,
+53f4a273dabfaedce5630438,Akif A. Bulgak,"Concordia University, Montreal, Canada",2002,Concordia University,,,org_10118,
+53f4534adabfaedd74e21cb0,Saadettin Erhan Kesen,"Faculty of Engineering and Architecture, Industrial Engineering Department, Selcuk University, Campus, 42075 Konya, Turkey",2009,Selcuk University,Faculty of Engineering and Architecture,,org_10110,dept_10114
+53f432d4dabfaeb1a7bd0098,M. Duran Toksari,"Faculty of Engineering , Industrial Engineering Department, Erciyes University, 38039 Kayseri, Turkey",2009,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f439c5dabfaee0d9b83c31,Zülal Güngör,"Faculty of Engineering and Architecture, Industrial Engineering Department, Gazi University, Maltepe, 06570 Ankara, Turkey",2009,Gazi University,Faculty of Engineering and Architecture,,org_10012,dept_10026
+53f31de5dabfae9a84444d44,Ertan Güner,"Faculty of Engineering and Architecture, Industrial Engineering Department, Gazi University, Maltepe, 06570 Ankara, Turkey",2009,Gazi University,Faculty of Engineering and Architecture,,org_10012,dept_10026
+53f4315bdabfaee0d9b2f42f,Vangelis Gazis,"AGT Group (R&amp;D) GmbH, Darmstadt, Germany - c - ",2012,AGT Group (R&amp;D) GmbH,AGT Group (R&amp;D) GmbH,,org_10119,dept_10116
+53f438dddabfaeb22f488ff1,Konstantinos Sasloglou,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f431b4dabfaee43ebfcbd6,Nikolaos Frangiadakis,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f446fbdabfaec09f1cb771,Panayotis Kikiras,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f438bfdabfaec09f19353c,I. Kuban Altinel,,2011,Unknown,Unknown,Unknown,org_10043,dept_10042
+54056602dabfae91d3fde70d,Necati Aras,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2011,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f436afdabfaeecd6961902,Kerem Can Özkisacik,"Peppers & Rogers Grp, Istanbul, Turkey",2011,Peppers & Rogers Grp,,,org_10120,
+53f4388adabfaee43ec440b0,Burcin Cakir,"Department of Industrial Engineering, Faculty of Engineering, Baskent University, Turkey",2011,Baskent University,Department of Industrial Engineering,,org_10121,dept_10117
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Department of Industrial Engineering, Faculty of Engineering, Gazi University, Turkey",2011,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Department of Industrial Engineering, Faculty of Engineering, Baskent University, Turkey",2011,Baskent University,Department of Industrial Engineering,,org_10121,dept_10117
+53f42f2adabfaedce54dc366,Aslı Sencer Erdem,"Department of Management Information Systems, Bogazici University, 34342 Bebek, Istanbul, Turkey",2012,Bogazici University,Department of Management Information Systems,,org_10000,dept_10118
+53f43a6adabfaee4dc7a88b3,Emir Göçen,"Department of Management Information Systems, Bogazici University, 34342 Bebek, Istanbul, Turkey",2012,Bogazici University,Department of Management Information Systems,,org_10000,dept_10118
+53f43383dabfaedd74d8318d,Fatih Emre Boran,"Institute of Science and Technology, Department of Industrial Engineering, Gazi University, 06570 Ankara, Turkey",2009,Institute of Science and Technology,Department of Industrial Engineering,,org_10122,dept_10119
+53f4367edabfaee0d9b65dbf,Serkan Genç,"Institute of Science and Technology, Department of Industrial Engineering, Gazi University, 06570 Ankara, Turkey",2009,Institute of Science and Technology,Department of Industrial Engineering,,org_10122,dept_10119
+53f43253dabfaee43ec04d04,Mustafa Kurt,"Department of Industrial Engineering, Gazi University, 06570 Ankara, Turkey",2009,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f435b1dabfaec22ba7b963,Diyar Akay,"Department of Industrial Engineering, Gazi University, 06570 Ankara, Turkey",2009,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42b00dabfaec22b9f0ac9,Abdulrezak Mohamed,"Assistant Prof., Department of Civil Engineering, Eastern Mediterranean University, Gazimagusa, Mersin 10, Turkey",2002,Eastern Mediterranean University,Department of Civil Engineering,,org_10024,dept_10120
+53f44263dabfaee02ad0b5ef,Tahir Celik,"Prof., Department of Civil Engineering, Eastern Mediterranean University, Gazimagusa, Mersin 10, Turkey",2002,Eastern Mediterranean University,Department of Civil Engineering,,org_10024,dept_10120
+53f45196dabfaeecd69d90fd,Tarek M. Zayed,"Zagazig University, Zagazig, EGYPT",2001,Zagazig University,,,org_10014,
+54877b7adabfae9b40134738,Daniel W. Halpin,"Purdue University, West Lafayette, IN",2001,Purdue University,,,org_10123,
+53f322e9dabfae9a84460918,Sebnem Yilmaz,"Dokuz Eylul Univ, Fac Engn, Dept Ind Engn, TR-35160 Buca Izmir, Turkey",2013,Dokuz Eylul Univ,Dept Ind Engn,,org_10124,dept_10121
+53f46fd4dabfaeee22a76d1c,Nimetullah Burnak,"Eskisehir Osmangazi Univ, Fac Engn & Architecture, Dept Ind Engn, TR-26480 Eskisehir, Turkey",2013,Eskisehir Osmangazi Univ,Dept Ind Engn,,org_10033,dept_10035
+53f439c5dabfaee0d9b83c31,Zülal Güngör,Gazi University Industrial Engineering Department Maltepe 06570 Ankara Turkey,2007,Gazi University Industrial Engineering Department Maltepe 06570 Ankara Turkey,,,org_10125,
+53f4331fdabfaeecd693deb9,Feyzan Arıkan,Gazi University Industrial Engineering Department Maltepe 06570 Ankara Turkey,2007,Gazi University Industrial Engineering Department Maltepe 06570 Ankara Turkey,,,org_10125,
+53f4545bdabfaee1c0b25870,Adil Baykasoğlu,University of Gaziantep Department of Industrial Engineering Gaziantep Turkey,2009,University of Gaziantep Department of Industrial Engineering Gaziantep Turkey,,,org_10126,
+53f35d3bdabfae4b34976fc6,Lale Özbakır,Erciyes University Department of Industrial Engineering Kayseri Turkey,2009,Erciyes University Department of Industrial Engineering Kayseri Turkey,,,org_10127,
+53f32afbdabfae9a8448d1c4,Adnan Acan,"Department of Computer Engineering, Eastern Mediterranean University, TRNC, Gazimagusa, Turkey",2009,Eastern Mediterranean University,Department of Computer Engineering,,org_10024,dept_10027
+53f3b35ddabfae4b34b29416,Ahmet Ünveren,"Department of Computer Engineering, Eastern Mediterranean University, TRNC, Gazimagusa, Turkey",2009,Eastern Mediterranean University,Department of Computer Engineering,,org_10024,dept_10027
+53f438bcdabfaeb22f48770c,Uraz Yavanoglu,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f4ce17dabfaeedd277b6e9,Orhan Kaplan,"Gazi Univ, Dept Elect & Elect Engn, Ankara, Turkey",2013,Gazi Univ,Dept Elect & Elect Engn,,org_10023,dept_10122
+53f31bf2dabfae9a84439c96,Gizem Tanis,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f42f5bdabfaec22ba31387,Hacer Atli,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f43895dabfaec09f191a8e,Ozlem Milletsever,"Gazi Univ, Dept Comp Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f43ac1dabfaee4dc7ac4ae,Ugur Inal,"Cankaya Univ, Dept Comp Engn, Ankara, Turkey",2013,Cankaya Univ,Dept Comp Engn,,org_10128,dept_10123
+53f32afbdabfae9a8448d1c4,Adnan Acan,"Computer Engineering Dept., Eastern Mediterranean University, Gazimağusa, T.R.N.C. Mersin 10, Turkey",2004,Eastern Mediterranean University,Computer Engineering Dept.,,org_10024,dept_10124
+53f430e1dabfaedf43542efe,İbrahim Korkmaz,"Ministry of National Defense, Bakanlıklar, 06100 Ankara, Turkey",2008,Ministry of National Defense,,,org_10129,
+53f43a1cdabfaee2a1d08fea,Hadi Gökçen,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Gazi University, Maltepe, 06570 Ankara, Turkey",2008,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42bb7dabfaeb22f3ee87a,Tahsin Çetinyokuş,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Gazi University, Maltepe, 06570 Ankara, Turkey",2008,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42bdadabfaec09f0fcff7,Naci Genç,"Gazi Univ, Dept Elect Elect Engn, Ankara, Turkey",2012,Gazi Univ,Dept Elect Elect Engn,,org_10023,dept_10125
+53f42f02dabfaee0d9b11c74,İres İskender,"Gazi Univ, Dept Elect Elect Engn, Ankara, Turkey",2012,Gazi Univ,Dept Elect Elect Engn,,org_10023,dept_10125
+53f43297dabfaee2a1cbf3b7,Ümit Sami Sakalli,"Faculty of Engineering and Architecture, Department of Industrial Engineering, Gazi University, 06570 Ankara, Turkey",2009,Gazi University,Faculty of Engineering and Architecture,,org_10012,dept_10026
+53f448b9dabfaedd74df7fab,Burak Birgören,"Department of Industrial Engineering, Kirikkale University, 71451 Kirikkale, Turkey",2009,Kirikkale University,Department of Industrial Engineering,,org_10130,dept_10126
+53f447c0dabfaec09f1ce7e5,M. Adel El-Baz,"Dept. of Industrial and Systems Engineering, Faculty of Engineering, Zagazig University, Egypt",2011,Zagazig University,Dept. of Industrial and Systems Engineering,,org_10014,dept_10127
+53f430f7dabfaec09f141d7b,Serdar Birogul,"Mugla University, Technical Education Faculty, Electronics-Computer Department, Mugla, Turkey",2011,Mugla University,Technical Education Faculty,,org_10131,dept_10128
+53f47907dabfaee43ed3e38b,Cetin Elmas,"Gazi University, Technical Education Faculty, Electricity Department, Ankara, Turkey",2011,Gazi University,Technical Education Faculty,,org_10012,dept_10129
+53f4389adabfaeecd6973ace,Aydin Cetin,"Gazi University, Technical Education Faculty, Electronics-Computer Department, Ankara, Turkey",2011,Gazi University,Technical Education Faculty,,org_10012,dept_10129
+53f447c0dabfaec09f1ce7e5,M. Adel El-Baz,"Department of Industrial and Systems Engineering, Faculty of Engineering, Zagazig University, Zagazig, Egypt",2004,Zagazig University,Department of Industrial and Systems Engineering,,org_10014,dept_10130
+62aadbc8d9f2040d085e4166,M. GüRay GüLer,"Bogaziçi University, Department of Industrial Engineering, Istanbul, Turkey",2013,Bogaziçi University,Department of Industrial Engineering,,org_10060,dept_10131
+53f386bcdabfae4b34a17903,M. Emre Keskin,"Bogaziçi University, Department of Industrial Engineering, Istanbul, Turkey",2013,Bogaziçi University,Department of Industrial Engineering,,org_10060,dept_10131
+53f453ccdabfaee0d9be9bb2,Ana Magazinius,"Chalmers University of Technology, Gothenburg, Sweden",2010,Chalmers University of Technology,,,org_10003,
+562c7f5045cedb3398c3e5e6,Robert Feldt,"Chalmers University of Technology, Gothenburg, Sweden",2010,Chalmers University of Technology,,,org_10003,
+53f4326adabfaeb22f4483b3,Selçuk Özdemir,"Gazi Univ, Dept Comp Educ & Instruct Technol, Ankara, Turkey",2007,Gazi Univ,Dept Comp Educ & Instruct Technol,,org_10023,dept_10132
+53f42cb6dabfaec09f10ad19,Ebru Kılıç,"Gazi Univ, Dept Comp Educ & Instruct Technol, Ankara, Turkey",2007,Gazi Univ,Dept Comp Educ & Instruct Technol,,org_10023,dept_10132
+53f43b35dabfaedd74dcf11c,Tadeusz Nawarycz,,2013,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4360fdabfaeee229a86c0,Krzysztof Pytel,,2013,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f46553dabfaee43ecf277b,Maciej Gazicki-Lipman,,2013,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4659bdabfaeecd6a09f74,Wojciech Drygas,,2013,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4324edabfaeb22f446d10,Lidia Ostrowska-Nawarycz,,2013,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4b8d0dabfaedce564e98a,Bora Caglayan,"Bogazici University, Turkey",2012,Bogazici University,,,org_10000,
+53f4cf89dabfaeeee2f80b60,Ayse Tosun Misirli,"University of Oulu, Finland",2012,University of Oulu,,,org_10132,
+53f42866dabfaeb22f3cfaa4,Gul Calikli,"Bogazici University, Turkey",2012,Bogazici University,,,org_10000,
+53f45d46dabfaee1c0b469b9,Ayse Bener,"Ryerson University, Toronto, CA",2012,Ryerson University,,,org_10133,
+53f43388dabfaee02acad125,Turgay Aytac,Prescience Inc.,2012,Prescience Inc.,,,org_10134,
+53f3628ddabfae4b3498cc23,Burak Turhan,"University of Oulu, Finland",2012,University of Oulu,,,org_10132,
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Baskent Univ, Dept Ind Engn, Ankara, Turkey",2007,Baskent Univ,Dept Ind Engn,,org_10135,dept_10133
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Gazi Univ, Dept Ind Engn, Ankara, Turkey",2007,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f46971dabfaedd74e75e5f,Onder Belgin,"Natl Prod Ctr, Ankara, Turkey",2007,Natl Prod Ctr,,,org_10136,
+53f463c0dabfaee2a1da4500,Cevriye Gencer,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Gazi University, Ankara, Turkey",2008,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42fcbdabfaee02ac7f2c4,Emel Kizilkaya Aydogan,"Department of Industrial Engineering, Faculty of Engineering, Erciyes University, Kayseri, Turkey",2008,Erciyes University,Department of Industrial Engineering,,org_10001,dept_10134
+53f449cbdabfaee43ec8b53d,Coskun Celik,"Department of Operational Research, Defence Sciences Institute, Turkish Military Academy, Ankara, Turkey",2008,Defence Sciences Institute,Department of Operational Research,,org_10137,dept_10135
+53f46907dabfaee4dc858b32,M. Shamsuzzaman,"Department of Industrial Engineering and Management, College of Engineering, University of Sharjah, PO Box 27272, Sharjah, United Arab Emirates",2009,College of Engineering,Department of Industrial Engineering and Management,,org_10138,dept_10136
+5448b2d0dabfae87b7e660f4,Zhang Wu,"School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore 639798, Singapore",2009,Nanyang Technological University,School of Mechanical and Aerospace Engineering,,org_10139,dept_10137
+53f431a1dabfaedce54fb867,M. Reaz-us Salam Elias,"Department of Mechanical Engineering, Dhaka University of Engineering and Technology, Gazipur-1700, Bangladesh",2009,Dhaka University of Engineering and Technology,Department of Mechanical Engineering,,org_10140,dept_10138
+53f44fecdabfaee2a1d5a6f0,Rizvan Erol,"Department of Industrial Engineering, Cukurova University, Adana, Turkey",2012,Cukurova University,Department of Industrial Engineering,,org_10141,dept_10139
+53f45c34dabfaee4dc827b29,Cenk Sahin,"Department of Industrial Engineering, Cukurova University, Adana, Turkey",2012,Cukurova University,Department of Industrial Engineering,,org_10141,dept_10139
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Department of Industrial Engineering, Dokuz Eylul University, Izmir, Turkey",2012,Dokuz Eylul University,Department of Industrial Engineering,,org_10142,dept_10140
+53f4ce6fdabfaeed1ff81980,Vahit Kaplanoglu,"Department of Industrial Engineering, University of Gaziantep, Gaziantep, Turkey",2012,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f45b64dabfaee02ad6b51c,E. Habtemariam,"Univ Witwatersrand, Sch Elect & Informat Engn, Johannesburg, South Africa",2007,Univ Witwatersrand,,,org_10064,
+54843950dabfae8a11fb1f3f,Tshilidzi Marwala,"Univ Witwatersrand, Sch Elect & Informat Engn, Johannesburg, South Africa",2007,Univ Witwatersrand,,,org_10064,
+53f44c88dabfaee4dc7ea27c,Monica Lagazio,"Univ Witwatersrand, Sch Elect & Informat Engn, Johannesburg, South Africa",2007,Univ Witwatersrand,,,org_10064,
+53f46f61dabfaee02adb83c5,Ana Magazinovic,"Chalmers, Computer Science and Engineering, Gothenburg, Sweden SE 421 96",2008,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f45729dabfaee43ecbfa45,Joakim Pernstål,"Chalmers, Computer Science and Engineering, Gothenburg, Sweden SE 421 96",2008,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f47116dabfaee2a1dd8d84,Peter Öhman,"Chalmers, Computer Science and Engineering, Gothenburg, Sweden SE 421 96",2008,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f4545bdabfaee1c0b25870,Adil Baykasoğlu,"University of Gaziantep, Department of Industrial Engineering, 27310 Gaziantep, Turkey",2009,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f4653bdabfaedd74e65309,Ahmet Öztaş,"University of Gaziantep, Department of Civil Engineering, 27310 Gaziantep, Turkey",2009,University of Gaziantep,Department of Civil Engineering,,org_10143,dept_10143
+53f42cc5dabfaedce54bc408,Erdoğan Özbay,"University of Gaziantep, Department of Civil Engineering, 27310 Gaziantep, Turkey",2009,University of Gaziantep,Department of Civil Engineering,,org_10143,dept_10143
+53f47378dabfaec09f2727d4,M. Arikan,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2006,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+540fe75fdabfae450f4b3a1c,S. Erol,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",2006,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f4333edabfaeecd693f303,Engin Deniz Diktas,"Bogazici Univ, Dept Comp Engn, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f43467dabfaeecd694c724,Ali Vahit Sahiner,"Bogazici Univ, Dept Comp Engn, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f458c9dabfaee43ecc5cb9,Lale Özbakir,"Erciyes University, Faculty of Engineering, Department of Industrial Engineering, Kayseri, Turkey",2011,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+5408beb4dabfae450f43cade,Adil Baykasoglu,"University of Gaziantep, Faculty of Engineering, Department of Industrial Engineering, Gaziantep, Turkey",2011,University of Gaziantep,Faculty of Engineering,,org_10143,dept_10144
+53f44d5ddabfaee1c0b08b9f,Beyza Görkemli,"Erciyes University, Faculty of Engineering, Department of Industrial Engineering, Kayseri, Turkey",2011,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f42a52dabfaeb2acfbb1cf,Latife Görkemli,"Erciyes University, Faculty of Engineering, Department of Industrial Engineering, Kayseri, Turkey",2011,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f4487adabfaeee229ffd5c,Türker Tanergüçlü,"Department of Operational Research, Defence Sciences Institute, Turkish Military Academy, Ankara, Turkey",2012,Defence Sciences Institute,Department of Operational Research,,org_10137,dept_10135
+53f43b21dabfaee0d9b92858,Hakan Maraş,"Photogrammetry Department, General Coımmand of Mapping, Ankara, Turkey",2012,Photogrammetry Department,Photogrammetry Department,,org_10145,dept_10145
+53f463c0dabfaee2a1da4500,Cevriye Gencer,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Gazi University, Ankara, Turkey",2012,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f3a8f4dabfae4b34aeae6e,Haluk Aygüneş,"Department of Industrial Engineering, Faculty of Engineering and Architecture, Çankaya University, Ankara, Turkey",2012,Çankaya University,Department of Industrial Engineering,,org_10146,dept_10146
+53f4393adabfaeee229c6177,Adl Baykasoğlu,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,2004,Department of Industrial Engineering University of Gaziantep 27310 Gaziantep Turkey,,,org_10031,
+53f458c9dabfaee43ecc5cb9,Lale özbakir,Department of Industrial Engineering Erciyes University Kayseri Turkey,2004,Department of Industrial Engineering Erciyes University Kayseri Turkey,,,org_10147,
+53f42c96dabfaee1c0a27bd5,Alİ İhsan Sönmez,Department of Management CAG University Tarsus—Mersin Turkey,2004,Department of Management CAG University Tarsus—Mersin Turkey,,,org_10148,
+53f462a2dabfaeee22a45ce3,Cagatay Catal,"TUBITAK, Marmara Res Ctr, Inst Informat Technol, Kocaeli, Turkey",2009,TUBITAK,,,org_10149,
+53f45bffdabfaee0d9c0892a,Ugur Sevim,"Bogazici Univ, Dept Comp, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp,,org_10018,dept_10147
+53f42ceadabfaeb1a7b84664,Banu Diri,"Yildiz Tech Univ, Dept Comp, Istanbul, Turkey",2009,Yildiz Tech Univ,Dept Comp,,org_10150,dept_10148
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Department of Industrial Engineering, Gazi University, Turkey",2006,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+54329392dabfaeb4c6a8f58f,Mitsuo Gen,"Graduate School of Information, Production and Systems, Waseda University, Japan",2006,Waseda University,Graduate School of Information,,org_10109,dept_10105
+53f55c18dabfae4e4ff80625,Lin Lin,"Graduate School of Information, Production and Systems, Waseda University, Japan",2006,Waseda University,Graduate School of Information,,org_10109,dept_10105
+53f3260edabfae9a84471d8e,Turan Paksoy,"Department of Industrial Engineering, Selcuk University, Turkey",2006,Selcuk University,Department of Industrial Engineering,,org_10110,dept_10106
+53f42e01dabfaeb22f41053c,Metin Dağdeviren,"Department of Industrial Engineering, Gazi University, 06570 Maltepe, Ankara, Turkey",2008,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f444a5dabfaeee229f0f88,İhsan Yüksel,"Department of Business Management, Kırıkkale University, 71450 Kırıkkale, Turkey",2008,Kırıkkale University,Department of Business Management,,org_10107,dept_10149
+53f43a42dabfaee4dc7a6aa2,Yavuz Acar,"Department of Management, Bogazici University, Istanbul, Turkey",2009,Bogazici University,Department of Management,,org_10000,dept_10150
+53f433afdabfaee2a1ccb52b,Sukran N. Kadipasaoglu,"C.T. Bauer College of Business, Department of DISC, 334 Melcher Hall, 4800 Calhoun Road, University of Houston, Houston, TX 77204-6021, USA",2009,C.T. Bauer College of Business,Department of DISC,,org_10151,dept_10151
+53f4654ddabfaedd74e65706,Jamison M. Day,"C.T. Bauer College of Business, Department of DISC, 334 Melcher Hall, 4800 Calhoun Road, University of Houston, Houston, TX 77204-6021, USA",2009,C.T. Bauer College of Business,Department of DISC,,org_10151,dept_10151
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Department of Industrial Engineering, Baskent University, Baglica Kampusu 06530, Ankara, Turkey",2006,Baskent University,Department of Industrial Engineering,,org_10121,dept_10117
+53f43bfcdabfaee02acfea92,Tolga Bektas,"Department of Industrial Engineering, Baskent University, Baglica Kampusu 06530, Ankara, Turkey",2006,Baskent University,Department of Industrial Engineering,,org_10121,dept_10117
+53f45e2edabfaec09f221109,A. Eren Ultanir,"Department of Industrial Engineering, Gazi University, Ankara, Turkey",2006,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+62aac20fd9f2040d085d1f8f,SelçUk GöRen,"Abdullah Gül University, Faculty of Engineering and Natural Sciences, Department of Industrial Engineering, Aşık Veysel Bulvarı, Erciyes Teknopark, No: 4/67-A, 38039, Melikgazi ...",2013,Abdullah Gül University,Faculty of Engineering and Natural Sciences,,org_10152,dept_10152
+53f4621fdabfaedf43635016,Henri Pierreval,"Clermont University, IFMA, LIMOS, UMR CNRS 6158, Campus de Clermont-Ferrand, Les Cézeaux, F-63175 Aubière, Cedex, France",2013,Clermont University,,,org_10153,
+53f4534adabfaedd74e21cb0,Saadettin Erhan Kesen,"Selcuk Univ, Dept Ind Engn, TR-42075 Konya, Selcuklu, Turkey",2012,Selcuk Univ,Dept Ind Engn,,org_10154,dept_10153
+53f439c5dabfaee0d9b83c31,Zülal Güngör,"Gazi Univ, Ankara, Turkey",2012,Gazi Univ,,,org_10023,
+5408beb4dabfae450f43cade,Adil Baykasoglu,"University of Gaziantep, Department of Industrial Engineering, 27310 Gaziantep, Turkey",2010,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f439efdabfaee0d9b85022,Tolunay Gocken,"University of Gaziantep, Department of Industrial Engineering, 27310 Gaziantep, Turkey",2010,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f351f9dabfae4b3494be1c,Emad M. Kamhawi,"Zagazig University, Egypt",2008,Zagazig University,,,org_10014,
+53f4313cdabfaedd74d67ed0,Nihan Çiçek,"Bogazici Univ, Dept Elect & Elect Engn, Wireless Commun Lab, TR-34342 Istanbul, Turkey",2013,Bogazici Univ,Dept Elect & Elect Engn,,org_10018,dept_10154
+562d020b45cedb3398d2924e,Hakan Deliç,"Bogazici Univ, Dept Elect & Elect Engn, Wireless Commun Lab, TR-34342 Istanbul, Turkey",2013,Bogazici Univ,Dept Elect & Elect Engn,,org_10018,dept_10154
+53f435b1dabfaec22ba7b963,Diyar Akay,"Gazi University, Department of Industrial Engineering, Ankara, Turkey",2007,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f32d6adabfae9a8449a8c8,Ergün Eraslan,"Baskent University, Department of Industrial Engineering, Ankara, Turkey",2007,Baskent University,Department of Industrial Engineering,,org_10121,dept_10117
+53f445ecdabfaee0d9bb13ab,Cengiz Yoldas,"Commercial Pilot, Etimesgut, Ankara, Turkey",2007,Commercial Pilot,,,org_10155,
+53f47694dabfaee43ed362e8,Didem Gözüpek,"Dept. of Comput. Eng., Bogazici Univ., Istanbul, Turkey - c - ",2010,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+53f432abdabfaeb22f44b2da,Fatih Alagöz,bogazici university,2010,bogazici university,,,org_10053,
+53f4545bdabfaee1c0b25870,Adil Baykasoğlu,"University of Gaziantep, Department of Industrial Engineering, Gaziantep, Turkey",2009,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f463d3dabfaec09f2355cf,Abdülkadir Çevik,"University of Gaziantep, Department of Civil Engineering, Gaziantep, Turkey",2009,University of Gaziantep,Department of Civil Engineering,,org_10143,dept_10143
+53f35d3bdabfae4b34976fc6,Lale Özbakır,"Erciyes University, Department of Industrial Engineering, Kayseri, Turkey",2009,Erciyes University,Department of Industrial Engineering,,org_10001,dept_10134
+53f4486edabfaee43ec85dae,Sinem Kulluk,"Erciyes University, Department of Industrial Engineering, Kayseri, Turkey",2009,Erciyes University,Department of Industrial Engineering,,org_10001,dept_10134
+53f44896dabfaee02ad21c73,Aydin Sipahioglu,"Industrial Engineering Department, Eskisehir Osmangazi University, Eskisehir, 26480, Turkey",2010,Eskisehir Osmangazi University,Industrial Engineering Department,,org_10010,dept_10155
+53f45a35dabfaee0d9c0289c,Gokhan Kirlik,"Industrial Engineering Department, Eskisehir Osmangazi University, Eskisehir, 26480, Turkey",2010,Eskisehir Osmangazi University,Industrial Engineering Department,,org_10010,dept_10155
+53f4469adabfaee4dc7d1e5c,Osman Parlaktuna,"Electrical Engineering Department, Eskisehir Osmangazi University, Eskisehir, 26480, Turkey",2010,Eskisehir Osmangazi University,Electrical Engineering Department,,org_10010,dept_10156
+53f455a8dabfaeb22f4fe220,Ahmet Yazici,"Computer Engineering Department, Eskisehir Osmangazi University, Eskisehir, 26480, Turkey",2010,Eskisehir Osmangazi University,Computer Engineering Department,,org_10010,dept_10157
+53f45953dabfaec09f2111e0,Abdel Nasser H. Zaied,"College of Computers and Informatics, Zagazig University, Egypt",2009,College of Computers and Informatics,,,org_10156,
+54329392dabfaeb4c6a8f58f,Mitsuo Gen,"Waseda University Graduate School of Information, Production and Systems Tokyo Japan",2006,Waseda University Graduate School of Information,,,org_10157,
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,Gazi University Department of Industrial Engineering Ankara Turkey,2006,Gazi University Department of Industrial Engineering Ankara Turkey,,,org_10158,
+53f55c17dabfae4e4ff804b6,Lin Lin,"Waseda University Graduate School of Information, Production and Systems Tokyo Japan",2006,Waseda University Graduate School of Information,,,org_10157,
+53f440cfdabfaee0d9ba26bd,F. Altiparmak,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",1998,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f44128dabfaeb1a7c1caf7,B. Dengiz,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",1998,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+author_000117,A. E. Smith,"Gazi Univ, Dept Ind Engn, TR-06570 Ankara, Turkey",1998,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f44beedabfaee2a1d4b01b,Jack W. Farrell,Traffic Management Magazine,1974,Traffic Management Magazine,,,org_10159,
+53f4530bdabfaee4dc8048f2,William R. McCartin,The Noxell Corporation,1974,The Noxell Corporation,,,org_10160,
+53f44b85dabfaedf435e144f,Frank J. Cyrkiewicz,Gerber Scientific Instrument Co.,1974,Gerber Scientific Instrument Co.,,,org_10161,
+53f471e3dabfaee02adc1c6d,Edmund R. Piesciuk,The Carrier Corporation,1974,The Carrier Corporation,,,org_10162,
+53f45346dabfaee02ad4cf25,Phillip T. Catalano,"Steelcase, Inc.",1974,Steelcase,,,org_10163,
+53f438bfdabfaee2a1cfcb4d,Kaan Bür,"NETLAB, Department of Computer Engineering, Bogaziçi University, Bebek, 34342 Istanbul, Turkey",2005,Bogaziçi University,Department of Computer Engineering,,org_10060,dept_10158
+53f3511ddabfae4b34947f75,Cem Ersoy,"NETLAB, Department of Computer Engineering, Bogaziçi University, Bebek, 34342 Istanbul, Turkey",2005,Bogaziçi University,Department of Computer Engineering,,org_10060,dept_10158
+53f4d483dabfaeedd878255c,Ramazan Sahin,"Industrial Engineering Department, Engineering Faculty, Gazi University, Ankara, Turkey",2010,Gazi University,Industrial Engineering Department,,org_10012,dept_10107
+53f44bd5dabfaeee22a0ced7,Kadir Ertogral,"Industrial Engineering Department, TOBB University of Economics and Technology, 06560 Söğütözü, Ankara, Turkey",2010,TOBB University of Economics and Technology,Industrial Engineering Department,,org_10164,dept_10159
+53f37211dabfae4b349c4638,Orhan Türkbey,"Industrial Engineering Department, Engineering Faculty, Gazi University, Ankara, Turkey",2010,Gazi University,Industrial Engineering Department,,org_10012,dept_10107
+author_000118,ŞahinRamazan,,2010,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000119,ErtoğralKadir,,2010,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f45f5adabfaee02ad79117,Ekrem Kocaguneli,"Lane Dept. of Comput. Sci. & Electr. Eng., West Virginia Univ., Morgantown, WV, USA - c - ",2011,Lane Dept. of Comput. Sci. & Electr. Eng.,Lane Dept. of Comput. Sci. & Electr. Eng.,,org_10165,dept_10160
+53f44a94dabfaee0d9bc4bdc,Ayse T. Misirli,"Bogazici Univ, Comp Engn, TR-34342 Istanbul, Turkey",2011,Bogazici Univ,,,org_10018,
+53f4b8d0dabfaedce564e98a,Bora Caglayan,"Bogazici Univ, Comp Engn, TR-34342 Istanbul, Turkey",2011,Bogazici Univ,,,org_10018,
+53f45d46dabfaee1c0b469b9,Ayse Bener,"Ryerson Univ, Ted Rogers Sch Informat Technol Management, Toronto, ON, Canada",2011,Ryerson Univ,,,org_10166,
+548c9b4ddabfaed7b5fa44ed,Seref Sagiroglu,"Gazi Univ, Dept Comp Engn, Fac Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f46b36dabfaee2a1dc22b2,Duygu Sinanc,"Gazi Univ, Dept Comp Engn, Fac Engn, Ankara, Turkey",2013,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Department of Industrial Engineering, University of Gaziantep, 27310, Gaziantep, Turkey",2004,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f42e53dabfaec22ba241d1,Gurkan Ozturk,"Industrial Engineering Department, Eskisehir Osmangazi University, Bademlik, Eskisehir, Turkey",2006,Eskisehir Osmangazi University,Industrial Engineering Department,,org_10010,dept_10155
+53f4372cdabfaee4dc7897cf,Zehra Kamisli Ozturk,"Open Education Faculty No:312, Anadolu University, Eskisehir, Turkey",2006,Anadolu University,Open Education Faculty No:312,,org_10067,dept_10161
+53f4c8bcdabfaee57e77da1e,A. Attila Islier,"Industrial Engineering Department, Eskisehir Osmangazi University, Bademlik, Eskisehir, Turkey",2006,Eskisehir Osmangazi University,Industrial Engineering Department,,org_10010,dept_10155
+53f44196dabfaeb22f4b03c8,H. I. Bulbul,"Gazi Univ, Dept Comp Educ, Ankara, Turkey",2008,Gazi Univ,Dept Comp Educ,,org_10023,dept_10162
+author_000120,T. Bakir,,2008,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4432ddabfaeecd69a0a89,nureddin kirkavak,"Department of Industrial Engineering, Eastern Mediterranean University, Gazi Mağusa – TRNC, Mersin 10, Turkey",1999,Eastern Mediterranean University,Department of Industrial Engineering,,org_10024,dept_10163
+53f44bbfdabfaeb22f4d5f61,cemal dincer,"Department of Industrial Engineering, Bilkent University, Ankara 06533, Turkey",1999,Bilkent University,Department of Industrial Engineering,,org_10167,dept_10164
+author_000121,N Aras,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2008,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f42d9cdabfaeb2acfed675,M Orbay,"Casual Male Retail Grp Inc, Canton, MA USA",2008,Casual Male Retail Grp Inc,,,org_10168,
+53f447c6dabfaefedbb19c6d,I K Altinel,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2008,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f44ae1dabfaeee22a095b3,Faruk Geyik,"Department of Industrial Engineering,University of Gaziantep,Gaziantep,Turkey",2013,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f43379dabfaeecd6941c1d,Ayse Tugba Dosdogru,"Department of Industrial Engineering,University of Gaziantep,Gaziantep,Turkey",2013,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Gazi University, Celal Bayar Bulv. Maltepe 06570, Ankara/TURKEY",2000,Gazi University,,,org_10012,
+53f43a31dabfaedf435a2b40,Cigdem Alabas,"Gazi University, Celal Bayar Bulv. Maltepe 06570, Ankara/TURKEY",2000,Gazi University,,,org_10012,
+53f47599dabfaee02add0ee6,Manuel Carcenac,"Eastern Mediterranean Univ, Dept Comp Engn, Via Mersin 10, Gazimagusa, Turkey",2000,Eastern Mediterranean Univ,Dept Comp Engn,,org_10169,dept_10165
+53f32afbdabfae9a8448d1c4,Adnan Acan,"Eastern Mediterranean Univ, Dept Comp Engn, Gazimagusa, Turkey",2000,Eastern Mediterranean Univ,Dept Comp Engn,,org_10169,dept_10165
+53f453ccdabfaee0d9be9bb2,Ana Magazinius,"Chalmers, Computer Science and Engineering, SE-421 96 Gothenburg, Sweden",2010,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f45729dabfaee43ecbfa45,Joakim Pernstål,"Chalmers, Computer Science and Engineering, SE-421 96 Gothenburg, Sweden",2010,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f47116dabfaee2a1dd8d84,Peter Öhman,"Chalmers, Computer Science and Engineering, SE-421 96 Gothenburg, Sweden",2010,Chalmers,Computer Science and Engineering,,org_10144,dept_10142
+53f32afbdabfae9a8448d1c4,Adnan Acan,"Eastern Mediterranean Univ, Dept Comp Engn, Gazimagusa, TRNC, Turkey",2007,Eastern Mediterranean Univ,Dept Comp Engn,,org_10169,dept_10165
+53f3b35ddabfae4b34b29416,Ahmet Ünveren,"Eastern Mediterranean Univ, Dept Comp Engn, Gazimagusa, TRNC, Turkey",2007,Eastern Mediterranean Univ,Dept Comp Engn,,org_10169,dept_10165
+53f444cadabfaeee229f17ee,maria battarra,kadir has university,2012,kadir has university,,,org_10170,
+author_000122,i k alt inodot,bogazici university,2012,bogazici university,,,org_10053,
+560a134145cedb33970204a7,nel,university of maryland college park,2012,university of maryland college park,,,org_10171,
+560a134145cedb33970204a7,bruce l golden,kadir has university,2012,kadir has university,,,org_10170,
+53f384cadabfae4b34a0bf77,daniele vigo,university of maryland college park,2012,university of maryland college park,,,org_10171,
+543293d8dabfaeb54215ee09,e w phillips,kadir has university,2012,kadir has university,,,org_10170,
+53f43c43dabfaeecd699311b,Serafettin Alpay,"Eskisehir Osmangazi University, Industrial Engineering Department",2007,Eskisehir Osmangazi University,Industrial Engineering Department,,org_10010,dept_10155
+53f3a177dabfae4b34abcbd9,Mahmut Yavuz,"Eskisehir Osmangazi University, Mining Engineering Department, Eskisehir, Turkey",2007,Eskisehir Osmangazi University,Mining Engineering Department,,org_10010,dept_10166
+53f448c5dabfaec09f1d29d5,Ayse Tosun,"Software Research Laboratory, Computer Engineering Department, Bogazici University Istanbul, Turkey",2009,Bogazici University Istanbul,Software Research Laboratory,,org_10172,dept_10167
+53f45d46dabfaee1c0b469b9,Ayse Basar Bener,"Software Research Laboratory, Computer Engineering Department, Bogazici University Istanbul, Turkey",2009,Bogazici University Istanbul,Software Research Laboratory,,org_10172,dept_10167
+5408beb4dabfae450f43cade,Adil Baykasoglu,"University of Gaziantep, Department of Industrial Engineering, Gaziantep 27310, Turkey",2011,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f458c9dabfaee43ecc5cb9,Lale Özbakir,"Erciyes University, Faculty of Engineering, Department of Industrial Engineering, Kayseri, 38039, Turkey",2011,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f4486edabfaee43ec85dae,Sinem Kulluk,"Erciyes University, Faculty of Engineering, Department of Industrial Engineering, Kayseri, 38039, Turkey",2011,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f46b67dabfaeecd6a2079f,Asli Sencer,"Department of Management Information Systems, Bogazici University, Istanbul, Turkey",2013,Bogazici University,Department of Management Information Systems,,org_10000,dept_10118
+53f4ac60dabfaedce563de95,Birgul Basarir Ozel,"Department of Management Information Systems, Bogazici University, Istanbul, Turkey",2013,Bogazici University,Department of Management Information Systems,,org_10000,dept_10118
+53f42866dabfaeb22f3cfaa4,Gul Calikli,"Bogazici Univ, Dept Comp Engn, Software Res Lab, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f448c5dabfaec09f1d29d5,Ayse Tosun,"Bogazici Univ, Dept Comp Engn, Software Res Lab, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+562c60d245cedb3398c06c41,Ayse Basar Bener,"Bogazici Univ, Dept Comp Engn, Software Res Lab, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f4c903dabfaee57877e5ae,Melih Celik,"Bogazici Univ, Dept Comp Engn, Software Res Lab, Istanbul, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Department of Industrial Engineering, Dokuz Eylul University, Izmir, Turkey",2014,Dokuz Eylul University,Department of Industrial Engineering,,org_10142,dept_10140
+53f4ce33dabfaeedd077b852,Zeynep D. Durmusoglu,"Department of Industrial Engineering, University of Gaziantep, Gaziantep, Turkey",2014,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f42b04dabfaeb22f3e1ad4,Hasan Bal,"Department of Statistics, Faculty of Arts and Sciences, Gazi University, Teknikokullar, Ankara, Turkey",2006,Gazi University,Department of Statistics,,org_10012,dept_10046
+53f467eddabfaeee22a5970c,H. Hasan Örkcü,"Department of Statistics, Faculty of Arts and Sciences, Gazi University, Teknikokullar, Ankara, Turkey",2006,Gazi University,Department of Statistics,,org_10012,dept_10046
+53f47494dabfaec09f2772e1,Salih Çelebioglu,"Department of Statistics, Faculty of Arts and Sciences, Gazi University, Teknikokullar, Ankara, Turkey",2006,Gazi University,Department of Statistics,,org_10012,dept_10046
+53f43020dabfaee2a1c9f28a,Helmut E. Mausser,,1996,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4390ddabfaee1c0ab6e2a,Michael J. Magazine,,1996,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000123,John B. Moore,,1996,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f3623adabfae4b3498b78e,Ercan Senyigit,"Faculty of Engineering, Department of Industrial Engineering, Erciyes University, 38039 Melikgazi, Kayseri, Turkey",2013,Erciyes University,Faculty of Engineering,,org_10001,dept_10115
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Department of Industrial Engineering, Gazi University, Ankara, Turkey",2003,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Department of Industrial Engineering, Gazi University, Ankara, Turkey",2003,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+author_000124,Alice E. Smith,"Department of Industrial and Systems Engineering, Auburn University, Auburn, Alabama, USA. <rfc822>aesmith@eng.auburn.edu</rfc822>",2003,Auburn University,Department of Industrial and Systems Engineering,,org_10173,dept_10168
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Dokuz Eylul University, Faculty of Engineering, Department of Industrial Engineering, Izmir, Turkey",2012,Dokuz Eylul University,Faculty of Engineering,,org_10142,dept_10169
+53f439efdabfaee0d9b85022,Tolunay Gocken,"University of Gaziantep, Faculty of Engineering, Department of Industrial Engineering, Gaziantep, Turkey",2012,University of Gaziantep,Faculty of Engineering,,org_10143,dept_10144
+53f4d393dabfaeedd9781414,G. Gür,"Bogazici Univ., Istanbul, Turkey",2011,Bogazici Univ.,,,org_10174,
+53f432abdabfaeb22f44b2da,F. Alagöz,Bogazici University,2011,Bogazici University,,,org_10000,
+53f47694dabfaee43ed362e8,Didem Gözüpek,"Dept. of Comput. Eng., Bogazici Univ., Istanbul, Turkey - c - ",2009,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+53f4d3a7dabfaeedcf781b8e,Gaye Genç,"Bogazici Univ, Dept Comp Engn, Comp Networks Res Lab NETLAB, TR-80815 Bebek, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f3511ddabfae4b34947f75,Cem Ersoy,"Bogazici Univ, Dept Comp Engn, Comp Networks Res Lab NETLAB, TR-80815 Bebek, Turkey",2009,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f42d54dabfaedd74d35cd1,Burcu Yilmaz,"Department of Industrial Engineering, Faculty of Engineering, Gazi University, 06570 Maltepe, Ankara, Turkey",2011,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f42e01dabfaeb22f41053c,Metin Dağdeviren,"Department of Industrial Engineering, Faculty of Engineering, Gazi University, 06570 Maltepe, Ankara, Turkey",2011,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+5408beb4dabfae450f43cade,adil baykasoglu,"Department of Industrial Engineering, University of Gaziantep, Gaziantep, Turkey",2008,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f47e96dabfaee43ed5143b,Mustafa Göçken,"Gaziantep Univ, Dept Ind Engn, Gaziantep, Turkey",2008,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f458c9dabfaee43ecc5cb9,Lale Özbakir,"Erciyes Univ, Dept Ind Engn, Kayseri, Turkey",2008,Erciyes Univ,Dept Ind Engn,,org_10175,dept_10170
+53f4486edabfaee43ec85dae,Sinem Kulluk,"Erciyes Univ, Dept Ind Engn, Kayseri, Turkey",2008,Erciyes Univ,Dept Ind Engn,,org_10175,dept_10170
+53f44853dabfaee02ad209c0,Mehmet Islamoglu,"Department of Business Administration,Eastern Mediterranean University,Gazimagusa,Cyprus",2007,Eastern Mediterranean University,Department of Business Administration,,org_10024,dept_10171
+53f43322dabfaee0d9b44819,Jonathan Liebenau,"Department of Management (Information Systems and Innovation),London School of Economics and Political Science,London,UK",2007,Department of Management (Information Systems and Innovation),Department of Management (Information Systems and Innovation),,org_10176,dept_10172
+562b0a2545cedb339896b2ba,Ahmet Aktas,"Department of Industrial Engineering, Faculty of Engineering, Gazi University, Ankara, Turkey and Department of Industrial Engineering, Faculty of Engineering & Architecture, Abant Izzet Baysal Un ...",2015,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f446d6dabfaedd74df018d,Selcuk Cebi,"Deparment of Industrial Engineering, Faculty of Engineering, Karadeniz Technical University, Trabzon, Turkey",2015,Karadeniz Technical University,Deparment of Industrial Engineering,,org_10177,dept_10173
+562b0a2545cedb339896b2c0,Izzettin Temiz,"Department of Industrial Engineering, Faculty of Engineering, Gazi University, Ankara, Turkey",2015,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f43950dabfaec09f198fbf,Nuray Girginer,"Eskisehir Osmangazi University, Eskisehir, Turkey",2015,Eskisehir Osmangazi University,,,org_10010,
+562b0da345cedb339897007d,Tunç Köse,"Eskisehir Osmangazi University, Eskisehir, Turkey",2015,Eskisehir Osmangazi University,,,org_10010,
+562b0da345cedb3398970080,Nurullah Uçkun,"Eskisehir Osmangazi University, Eskisehir, Turkey",2015,Eskisehir Osmangazi University,,,org_10010,
+53f4529bdabfaee1c0b1e628,Yarman Barlas,"Bogaziçi University, Bebek, Istanbul, Turkey",1996,Bogaziçi University,,,org_10060,
+53f448c6dabfaee02ad22918,Vedat G. Diker,"Bogaziçi University, Bebek, Istanbul, Turkey",1996,Bogaziçi University,,,org_10060,
+53f45711dabfaec09f208fca,Deniz Aksen,"Koc Univ, Coll Adm Sci & Econ, TR-34450 Istanbul, Turkey",2010,Koc Univ,,,org_10178,
+53f42ca4dabfaedce54ba601,Nuray Piyade,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2010,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+54056602dabfae91d3fde70d,Necati Aras,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2010,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+562c9a6445cedb3398c73546,Monica Lagazio,"Trilateral Research & Consulting, Crown House, 72 Hammersmith Road, London, W14 8TH, UK",2014,Trilateral Research & Consulting,,,org_10179,
+562c9a6545cedb3398c73549,Nazneen Sherif,"Incisive Media, 32-34 Broadwick Street, London, W1A 2HG, UK",2014,Incisive Media,,,org_10180,
+562c9a6545cedb3398c7354c,Mike Cushman,"Department of Management, London School of Economics and Political Science, Houghton Street, London, WC2A 2AE, UK",2014,Department of Management,Department of Management,,org_10181,dept_10174
+53f46d71dabfaeee22a6e03a,Yakup Kara,"Department of Industrial Engineering, Selçuk University, Konya, Turkey",2014,Selçuk University,Department of Industrial Engineering,,org_10182,dept_10175
+53f42faadabfaee43ebe25a0,Yakup Atasagun,"Department of Industrial Engineering, Selçuk University, Konya, Turkey",2014,Selçuk University,Department of Industrial Engineering,,org_10182,dept_10175
+53f43a1cdabfaee2a1d08fea,Hadi Gökçen,"Department of Industrial Engineering, Gazi University, Ankara, Turkey",2014,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+562cafa345cedb3398c950be,Seda Hezer,"Department of Industrial Engineering, Selçuk University, Konya, Turkey",2014,Selçuk University,Department of Industrial Engineering,,org_10182,dept_10175
+562cafa345cedb3398c950c1,Neslihan Demirel,"Department of Industrial Engineering, Gazi University, Ankara, Turkey",2014,Gazi University,Department of Industrial Engineering,,org_10012,dept_10043
+53f45c42dabfaeb22f51693e,Okan Örsan Özener,"Ozyegin Univ, Dept Ind Engn, Istanbul, Turkey",2014,Ozyegin Univ,Dept Ind Engn,,org_10041,dept_10176
+53f4b3cedabfaedce5647e41,Refik Güllü,"Bogazici Univ, Dept Ind Engn, Istanbul, Turkey",2014,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f44c12dabfaee02ad2ff3a,Nesim K. Erkip,"Bilkent Univ, Ankara, Turkey",2014,Bilkent Univ,,,org_10183,
+53f4761cdabfaeee22a8e6f0,Derya Cavdar,"Dept. of Comput. Eng., Bogazici Univ., Istanbul, Turkey - c - ",2014,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+53f432abdabfaeb22f44b2da,Fatih Alagöz,"Department of Computer Engineering, Boğaziçi University, Istanbul, Turkey",2014,Boğaziçi University,Department of Computer Engineering,,org_10184,dept_10177
+53f4315bdabfaee0d9b2f42f,Vangelis Gazis,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a32,Manuel Görtz,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a35,Marco Huber,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a38,Alessandro Leonardi,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a3b,Kostas Mathioudakis,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a3e,Alexander Wiesmaier,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+562d10fc45cedb3398d43a41,Florian Zeiger,"AGT Grp R&D GmbH, Hilpertstr 35, D-64295 Darmstadt, Germany",2015,AGT Grp R&D GmbH,,,org_10185,
+548c9b4ddabfaed7b5fa44ed,Seref Sagiroglu,"Gazi Univ, Dept Comp Engn, Engn & Architecture Fac, TR-06570 Ankara, Turkey",2009,Gazi Univ,Dept Comp Engn,,org_10023,dept_10049
+53f42624dabfaeb2acfa6b15,Necla Özkaya,"Erciyes Univ, Fac Engn, Dept Comp Engn, TR-38039 Kayseri, Turkey",2009,Erciyes Univ,Dept Comp Engn,,org_10175,dept_10178
+56310e0445cedb3399c6f5a8,Binnur Görer,"Bilgisayar Muhendisligi Bolumu, Bogazici Univ., Istanbul, Turkey - c - ",2014,Bilgisayar Muhendisligi Bolumu,,,org_10186,
+562d54ac45cedb3398dc9cb5,Omer Uzun,"Bogazici Univ, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2013,Bogazici Univ,,,org_10018,
+53f44bdbdabfaee2a1d4abd7,Heysem Kaya,"Bogazici Univ, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2013,Bogazici Univ,,,org_10018,
+53f42e23dabfaee02ac6abad,Fikret Gürgen,"Bogazici Univ, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2013,Bogazici Univ,,,org_10018,
+562d54ac45cedb3398dc9cbd,Füsun Varol,"Trakya Univ, Kadin Hastaliklari Dogum ABD, Edirne, Turkey",2013,Trakya Univ,,,org_10187,
+562d710645cedb3398e08115,"Turan, Aycan","Management Information Systems Department Bogazici University, Istanbul, Turkey - c - ",2014,Management Information Systems Department Bogazici University,,,org_10188,
+author_000125,"Metin, Bilgin",,2014,Unknown,Unknown,Unknown,org_10043,dept_10042
+562d710645cedb3398e0811b,"Sencer, Asli",,2014,Unknown,Unknown,Unknown,org_10043,dept_10042
+562d93a645cedb3398e6826d,"Tunca, C.","Can Tunca is with Computer Networks Research Laboratory, NETLAB, Department of Computer Engineering, Bogazici University, Bebek, 34342 Istanbul, Turkey.(email:can.tunca@boun.edu.tr) - c - ",2015,Bogazici University,Can Tunca is with Computer Networks Research Laboratory,,org_10000,dept_10179
+53f42b7bdabfaeb2acfcc4a3,Sinan Isik,,2015,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f454d4dabfaeb22f4fae27,Mehmet Yunus Donmez,,2015,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000126,"Ersoy, C.",,2015,Unknown,Unknown,Unknown,org_10043,dept_10042
+54890d0adabfae8a11fb43db,Kenneth R. Baker,"Amos Tuck School of Business Administration, Dartmouth College, Hanover, NH 03755-9002, USA",2002,Dartmouth College,Amos Tuck School of Business Administration,,org_10189,dept_10180
+53f4390ddabfaee1c0ab6e2a,Michael J. Magazine,"Department of QAOM, University of Cincinnati, Cincinnati, OH 45221-0130, USA",2002,University of Cincinnati,Department of QAOM,,org_10190,dept_10181
+53f35c5adabfae4b34973cde,George G. Polak,"MSIS Department, Wright State University, Dayton, OH 45435, USA",2002,Wright State University,MSIS Department,,org_10191,dept_10182
+562fcf3f45cedb33997f7803,"Algazi, V.R.","Center for Image Process. Integrated Comput., California Univ., Davies, CA, USA - c - ",1990,Center for Image Process. Integrated Comput.,Center for Image Process. Integrated Comput.,,org_10192,dept_10183
+author_000127,P. L. Kelly,,1990,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4d087dabfaeedcf77e073,"Estes, R.R.",,1990,Unknown,Unknown,Unknown,org_10043,dept_10042
+5631b03d45cedb3399edfb2e,H. Isil Bozma,"Dept. of Electr. & Electron. Eng., Bogazici Univ., Istanbul, Turkey - c - ",1994,Dept. of Electr. & Electron. Eng.,Dept. of Electr. & Electron. Eng.,,org_10193,dept_10184
+548f19addabfaef989f09770,James S. Duncan,"Departments of Diagnostic Radiology and Electrical Engineering, Yale University, New Heaven, CT, USA",1994,Yale University,Departments of Diagnostic Radiology and Electrical Engineering,,org_10194,dept_10185
+563180d845cedb3399e33e93,B. John Oommen,"Sch. of Comput. Sci., Carleton Univ., Ottawa, Ont., Canada - c - ",1998,Sch. of Comput. Sci.,,,org_10195,
+562fcc4645cedb33997ec7fa,I. Kuban Altinel,"Department of Industrial Engineering, Bogaziçi University, Istanbul, Turkey",1998,Bogaziçi University,Department of Industrial Engineering,,org_10060,dept_10131
+54056602dabfae91d3fde70d,Necati Aras,"Türk Elektrik End, Istanbul, Turkey",1998,Türk Elektrik End,,,org_10196,
+562f5b2145cedb339963081a,Ertan Onur,"Department of Computer Engineering, BoÂ¿aziÃ§i University, Bebek 34342 Istanbul, Turkey - c - ",2006,BoÂ¿aziÃ§i University,Department of Computer Engineering,,org_10197,dept_10186
+53f7b4d9dabfae938c6d1c0f,"Ersoy, C.","Bogazici Univ, Dept Comp Engn, TR-34342 Istanbul, Turkey",2006,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+562f5b2145cedb3399630822,Hakan Deliç,"Bogazici Univ, Dept Elect & Elect Engn, TR-34342 Istanbul, Turkey",2006,Bogazici Univ,Dept Elect & Elect Engn,,org_10018,dept_10154
+author_000128,Lale Akarun,"Bogazici Univ, Dept Comp Engn, TR-34342 Istanbul, Turkey",2006,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f440cfdabfaee0d9ba26bd,"Altiparmak, F.","Gazi Univ., Gazi - c - ",2007,Gazi Univ.,,,org_10198,
+53f43202dabfaee4dc7542ef,"Karaoglan, I.","Selcuk Univ, Dept Ind Engn, Konya, Turkey",2007,Selcuk Univ,Dept Ind Engn,,org_10154,dept_10153
+562faa0145cedb339976b8b5,"Yilmaz, E.","Dept. of Electr. & Electron. Eng., Bogazici Univ., Istanbul - c - ",2007,Dept. of Electr. & Electron. Eng.,Dept. of Electr. & Electron. Eng.,,org_10193,dept_10184
+53f45753dabfaee2a1d77b32,"Dundar, G.","Bogazici Univ, Dept Elect & Elect Engn, TR-34342 Istanbul, Turkey",2007,Bogazici Univ,Dept Elect & Elect Engn,,org_10018,dept_10154
+562fc58245cedb33997d5fda,J. Theresia Essen,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE and HagaZiekenhuis, Den Haag, The Netherlands 2504 LN",2014,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+562fc58245cedb33997d5fde,Joël M. Bosch,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE and HagaZiekenhuis, Den Haag, The Netherlands 2504 LN",2014,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+53f4520cdabfaec09f1f640e,Erwin W. Hans,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE",2014,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+562fc58245cedb33997d5fe5,Mark Houdenhoven,"HagaZiekenhuis, Den Haag, The Netherlands 2504 LN",2014,HagaZiekenhuis,,,org_10200,
+562fc58245cedb33997d5fe9,Johann L. Hurink,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE",2014,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+53f46cafdabfaee2a1dc7d5d,Fulya Altiparmak,"Dept. of Ind. Eng., Gazi Univ., Ankara - c - ",2009,Dept. of Ind. Eng.,Dept. of Ind. Eng.,,org_10201,dept_10188
+53f4334edabfaeb2ac033ead,Berna Dengiz,"Baskent Univ, Dept Ind Engn, Fac Engn, TR-06490 Ankara, Turkey",2009,Baskent Univ,Dept Ind Engn,,org_10135,dept_10133
+54489b93dabfae87b7e4e803,Alice E. Smith,"Auburn Univ, Dept Ind & Syst Engn, Auburn, AL 36849 USA",2009,Auburn Univ,Dept Ind & Syst Engn,,org_10202,dept_10189
+53f43fe6dabfaec09f1b81e5,Halil Ibrahim Bulbul,"Dept. of Comput. Educ., Gazi Univ., Ankara, Turkey - c - ",2011,Dept. of Comput. Educ.,Dept. of Comput. Educ.,,org_10203,dept_10190
+56300b6f45cedb33998e18e5,Özkan Unsal,,2011,Unknown,Unknown,Unknown,org_10043,dept_10042
+56301fbe45cedb33999316bd,Esra Sahin,"Bilgisayar Muhendisligi Bolumu, Gazi Univ., Ankara, Turkey - c - ",2012,Bilgisayar Muhendisligi Bolumu,,,org_10186,
+56301fbe45cedb33999316c1,Begum Mutlu,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+56301fbe45cedb33999316c5,Oktay Yildiz,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+56301fbe45cedb33999316c9,Ebru Arikan Ozturk,,2012,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f43f2adabfaefedbb02745,Serkan Altuntas,"Department of Industrial Engineering, Bayburt University, Bayburt, Turkey",2012,Bayburt University,Department of Industrial Engineering,,org_10204,dept_10191
+53f45a14dabfaeecd69f8d75,Turkay Dereli,"Department of Industrial Engineering, University of Gaziantep, Gaziantep, Turkey",2012,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+5630fd7245cedb3399c3650f,Hanim Eken,"Inst. of Inf., Gazi Univ., Ankara, Turkey - c - ",2013,Inst. of Inf.,,,org_10205,
+53f453bfdabfaedd74e238b7,Murat Uzam,"Muhendislik-Mimarlik Fak., Meliksah Univ., Kayseri, Turkey - c - ",2014,Muhendislik-Mimarlik Fak.,,,org_10206,
+53f42da1dabfaec09f118009,Gökhan Gelen,"Gaziosmanpasa Univ, Muhendislik Doga Bilimleri Fak, Mekatronik Muhendisligi Bolumu, TR-60150 Tokat, Turkey",2014,Gaziosmanpasa Univ,,,org_10207,
+56313cc545cedb3399d26cb9,Emin Çagatay Güler,Biomedical Engineering Institute - c - ,1996,Biomedical Engineering Institute - c -,,,org_10208,
+author_000129,"Semkur, Bulent",bogazici university,1996,bogazici university,,,org_10053,
+53f43aebdabfaee0d9b90469,"Kahya, Yasemin P.",bogazici university,1996,bogazici university,,,org_10053,
+5631fb5f45cedb3399f80f1b,"Raudys, Sarunas",institute of mathematics and informatics,1996,institute of mathematics and informatics,,,org_10209,
+562dd24345cedb3398f17b86,"Turkmen, Ali Caner","Bilgisayar M&#x00FC;hendisli&#x011F;i B&#x00F6;l&#x00FC;m&#x00FC;, Bo&#x011F;azi&#x00E7;i &#x00DC;niversitesi, Istanbul, T&#x00FC;rkiye - c - ",2015,Bilgisayar M&#x00FC;hendisli&#x011F;i B&#x00F6;l&#x00FC;m&#x00FC;,,,org_10210,
+5631489345cedb3399d5a744,"Cemgil, Ali Taylan","Bogazici Univ, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2015,Bogazici Univ,,,org_10018,
+5631489e45cedb3399d5aae2,"Guner, Selcan","SATLAB, Bilgisayar M&#x00FC;hendisli&#x011F;i B&#x00F6;l&#x00FC;m&#x00FC;, Bo&#x011F;azi&#x00E7;i &#x00DC;niversitesi, &#x0130;stanbul, T&#x00FC;rkiye - c - ",2015,SATLAB,,,org_10211,
+5631489e45cedb3399d5aae6,"Selvi, Hakan","Bogazici Univ, SATLAB, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2015,Bogazici Univ,,,org_10018,
+53f4d393dabfaeedd9781414,"Gur, Gurkan","Bogazici Univ, SATLAB, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2015,Bogazici Univ,,,org_10018,
+5631489e45cedb3399d5aaee,"Alagoz, Fatih","Bogazici Univ, SATLAB, Bilgisayar Muhendisligi Bolumu, Istanbul, Turkey",2015,Bogazici Univ,,,org_10018,
+author_000130,Ozan Irsoy,"Dept. of Comput. Eng., Bogazici Univ., Istanbul, Turkey - c - ",2012,Dept. of Comput. Eng.,Dept. of Comput. Eng.,,org_10042,dept_10041
+56317e0045cedb3399e296f9,Olcay Taner Yildiz,isik university,2012,isik university,,,org_10212,
+author_000131,Ethem Alpaydin,"Bogazici Univ, Dept Comp Engn, TR-34342 Istanbul, Turkey",2012,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f46ec5dabfaee43ed17c69,Hande Küçükaydin,,2011,Unknown,Unknown,Unknown,org_10043,dept_10042
+5631fe4845cedb3399f8849b,Oguzhan Cicekoglu,"Electrical and Electronic Enginering Department, Bogazici University, 34342 BebekIstanbul, Turkey. <rfc822>cicekogl@boun.edu.tr</rfc822> <url>www.ee.boun.edu.tr/cicekoglu.html</url>",2019,Bogazici University,Electrical and Electronic Enginering Department,,org_10000,dept_10192
+5631fe4945cedb3399f8849f,Hakan Kuntman,"Department of Electronics and Communication, Engineering, Istanbul Technical University, Faculty of Electrical and Electronic Engineering, 80626 Maslak, Istanbul, Turkey. <rfc822>kuntman@ehb.itu.e ...",2019,Istanbul Technical University,Department of Electronics and Communication,,org_10213,dept_10193
+563204f645cedb3399f95e01,J. Theresia Essen,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE and HagaZiekenhuis, Den Haag, The Netherlands 2504 LN",2015,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+563204f645cedb3399f95e05,Mark Houdenhoven,"HagaZiekenhuis, Den Haag, The Netherlands 2504 LN",2015,HagaZiekenhuis,,,org_10200,
+562fc58245cedb33997d5fe9,Johann L. Hurink,"Center of Healthcare Operations Improvement and Research (CHOIR), University of Twente, Enschede, The Netherlands 7500 AE",2015,University of Twente,Center of Healthcare Operations Improvement and Research (CHOIR),,org_10199,dept_10187
+53f4315bdabfaee0d9b2f42f,vangelis gazis,,2003,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f428afdabfaeb2acfb3abb,nikos houssos,,2003,Unknown,Unknown,Unknown,org_10043,dept_10042
+5409270ddabfae450f465af7,nancy alonistioti,,2003,Unknown,Unknown,Unknown,org_10043,dept_10042
+54886ec0dabfaed7b5fa383c,lazaros merakos,,2003,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f39862dabfae4b34a81da3,S. M. Abd-Elazim,zagazig university,2015,zagazig university,,,org_10214,
+53f442fbdabfaedf435c03b2,E. S. Ali,zagazig university,2015,zagazig university,,,org_10214,
+562c89d945cedb3398c55f88,mert edali,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2016,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f4539ddabfaee0d9be8f15,hakan yasarcan,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2016,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f44c13dabfaedf435e36e9,seren soner,"Bogazici Univ, Dept Comp Engn, Istanbul, Turkey",2016,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f452e9dabfaee0d9be638e,can ozturan,"Bogazici Univ, Dept Comp Engn, Istanbul, Turkey",2016,Bogazici Univ,Dept Comp Engn,,org_10018,dept_10039
+53f47a0cdabfaefedbbb9c48,Gürkan Gür,SATLABDepartment of Computer EngineeringBogazici University Bebek34342 IstanbulTurkey,2015,SATLABDepartment of Computer EngineeringBogazici University Bebek34342 IstanbulTurkey,,,org_10215,
+53f453bfdabfaedd74e238b7,murat uzam,"Meliksah Univ, Elekt Elekt Muhendisligi Bolumu, Muhendislik Mimarlik Fak, TR-38280 Kayseri, Turkey",2016,Meliksah Univ,,,org_10216,
+542a8171dabfae646d56b468,zhiwu li,xidian university,2016,xidian university,,,org_10217,
+53f42da1dabfaec09f118009,gokhan gelen,"Gaziosmanpasa Univ, Mekatronik Muhendisligi Bolumu, Muhendislik & Doga Bilimleri Fak, TR-60150 Tokat, Turkey",2016,Gaziosmanpasa Univ,,,org_10207,
+author_000132,rabiu saleh zakariyya,"Meliksah Univ, Elekt Elekt Muhendisligi Bolumu, Muhendislik Mimarlik Fak, TR-38280 Kayseri, Turkey",2016,Meliksah Univ,,,org_10216,
+53f46d54dabfaee02adb06e9,Reyhan Aydogan,"Interactive Intelligence Group,Delft University of Technology,Delft,The Netherlands",2015,Delft University of Technology,Interactive Intelligence Group,,org_10218,dept_10194
+53f42b21dabfaec09f0f031a,Tim Baarslag,"Agents, Interaction and Complexity Group,University of Southampton,Southampton,UK",2015,University of Southampton,Interaction and Complexity Group,,org_10219,dept_10195
+53f43019dabfaee43ebe7d16,Koen V. Hindriks,"Interactive Intelligence Group,Delft University of Technology,Delft,The Netherlands",2015,Delft University of Technology,Interactive Intelligence Group,,org_10218,dept_10194
+53f43562dabfaee1c0a94d84,Catholijn M. Jonker,"Interactive Intelligence Group,Delft University of Technology,Delft,The Netherlands",2015,Delft University of Technology,Interactive Intelligence Group,,org_10218,dept_10194
+543162b4dabfae8f29148bb5,Pinar Yolum,"Department of Computer Engineering,Bogazici University,Istanbul,Turkey",2015,Bogazici University,Department of Computer Engineering,,org_10000,dept_10000
+53f42c3fdabfaec09f10388c,Eren Özceylan,"Gaziantep Univ, Dept Ind Engn, TR-27310 Gaziantep, Turkey",2016,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+561998d645ce1e596440c375,Mehmet Kabak,"Gazi Univ, Dept Ind Engn, Ankara, Turkey",2016,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+53f42f23dabfaee02ac772e3,Metin Dagdeviren,"Gazi Univ, Dept Ind Engn, Ankara, Turkey",2016,Gazi Univ,Dept Ind Engn,,org_10023,dept_10056
+author_000133,Gökalp Erbeyoglu,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2016,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+53f4333bdabfaedf4355f203,Ümit Bilge,"Bogazici Univ, Dept Ind Engn, TR-34342 Istanbul, Turkey",2016,Bogazici Univ,Dept Ind Engn,,org_10018,dept_10016
+5408beb4dabfae450f43cade,Adil Baykasoglu,"Department of Industrial Engineering, Faculty of Engineering, University of Gaziantep, 27310 Gaziantep, Turkey.",2011,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+53f4ce6fdabfaeed1ff81980,Vahit Kaplanoglu,"Department of Industrial Engineering, Faculty of Engineering, University of Gaziantep, 27310 Gaziantep, Turkey",2011,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+5405b831dabfae92b41f807e,Stefan Koch,"Department of Management, Bogazici University, 34342Bebek, Istanbul, Turkey",2016,Bogazici University,Department of Management,,org_10000,dept_10150
+author_000134,Kurt Mitteregger,"BMD Systemhaus GmbH, Storchengasse 15, 1150Vienna, Austria",2016,BMD Systemhaus GmbH,,,org_10220,
+53f42ba1dabfaeb2acfceb4e,Sadegh Niroomand,eastern mediterranean university,2015,eastern mediterranean university,,,org_10221,
+53f49678dabfaedce56200d1,Abdollah Hadi-Vencheh,islamic azad university,2015,islamic azad university,,,org_10222,
+53f4d483dabfaeedd878255c,Ramazan Sahin,gazi university,2015,gazi university,,,org_10223,
+53f43487dabfaee1c0a8c0c8,Béla Vizvári,eastern mediterranean university,2015,eastern mediterranean university,,,org_10221,
+53f4ce6fdabfaeed1ff81980,Vahit Kaplanoglu,"University of Gaziantep, Department of Industrial Engineering, Gaziantep, Turkey",2016,University of Gaziantep,Department of Industrial Engineering,,org_10143,dept_10141
+author_000135,KaplanoğluVahit,,2016,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f42f4bdabfaeb2ac0022d7,Adil Baykasoglu,"Dept. of Industrial Engineering, Faculty of Engineering, Dokuz Eylül University, Izmir, Turkey",2015,Dokuz Eylül University,Dept. of Industrial Engineering,,org_10224,dept_10196
+562d661a45cedb3398deb3d5,Vahit Kaplanoglu,"Dept. of Industrial Engineering, Faculty of Engineering, Gaziantep University, Gaziantep, Turkey",2015,Gaziantep University,Dept. of Industrial Engineering,,org_10016,dept_10197
+author_000136,BaykasoğluAdil,,2015,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000135,KaplanoğluVahit,,2015,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f47e96dabfaee43ed5143b,Mustafa Göçken,"Adana Science and Technology University, Industrial Engineering Department, Yeşiloba Yerleşkesi, 01180, Adana, Turkey",2016,Adana Science and Technology University,Industrial Engineering Department,,org_10015,dept_10198
+62e48bccd9f204418d6a3c74,Mehmet Özçalici,"Kilis 7 Aralık University, Business and Administration Department, Kilis, Turkey",2016,Kilis 7 Aralık University,Business and Administration Department,,org_10036,dept_10199
+62e495a8d9f204418d6b91b5,Asli Boru,"Adana Science and Technology University, Industrial Engineering Department, Yeşiloba Yerleşkesi, 01180, Adana, Turkey",2016,Adana Science and Technology University,Industrial Engineering Department,,org_10015,dept_10198
+53f43379dabfaeecd6941c1d,Ayse Tugba Dosdogru,"Gaziantep University, Industrial Engineering Department, Gaziantep, Turkey",2016,Gaziantep University,Industrial Engineering Department,,org_10016,dept_10200
+author_000137,ÖzçalıcıMehmet,,2016,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000138,BoruAslı,,2016,Unknown,Unknown,Unknown,org_10043,dept_10042
+author_000139,DosdoğruAyşe Tuğba,,2016,Unknown,Unknown,Unknown,org_10043,dept_10042
+53f4761cdabfaeee22a8e6f0,Derya Çavdar,bogazici university,2015,bogazici university,,,org_10053,
+5447ee57dabfae87b7db0e43,Robert Birke,ibm,2015,ibm,,,org_10225,
+53f43911dabfaee1c0ab705b,Lydia Y. Chen,ibm,2015,ibm,,,org_10225,
+53f432abdabfaeb22f44b2da,Fatih Alagöz,bogazici university,2015,bogazici university,,,org_10053,
+53f43600dabfaeb2ac04fbc3,Elif Kılıç Delice,"Industrial Eng. Dept., Atatürk University, 25240 Erzurum, Turkey",2009,Atatürk University,Industrial Eng. Dept.,,org_10226,dept_10201
+53f439c5dabfaee0d9b83c31,Zülal Güngör,"Industrial Eng. Dept., Gazi University, 06570 Maltepe-Ankara, Turkey",2009,Gazi University,Industrial Eng. Dept.,,org_10012,dept_10202
+53f47e96dabfaee43ed5143b,Mustafa Göçken,"Adana Sci & Technol Univ, Dept Ind Engn, TR-01180 Adana, Turkey",2015,Adana Sci & Technol Univ,Dept Ind Engn,,org_10227,dept_10203
+62e495a8d9f204418d6b91b5,Asli Boru,"Adana Sci & Technol Univ, Dept Ind Engn, TR-01180 Adana, Turkey",2015,Adana Sci & Technol Univ,Dept Ind Engn,,org_10227,dept_10203
+53f43379dabfaeecd6941c1d,Ayşe Tuğba Dosdoğru,"Gaziantep Univ, Dept Ind Engn, TR-27310 Sehitkamil, Gaziantep, Turkey",2015,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+53f44ae1dabfaeee22a095b3,Faruk Geyik,"Gaziantep Univ, Dept Ind Engn, TR-27310 Sehitkamil, Gaziantep, Turkey",2015,Gaziantep Univ,Dept Ind Engn,,org_10062,dept_10061
+author_000001,Kemal Keskin,"Department of Electrical & Electronics Engineering, Eskisehir Osmangazi University, Eskisehir, Turkey",2015,Eskisehir Osmangazi University,Department of Electrical & Electronics Engineering,,org_10010,dept_10011
+53f43ed1dabfaefedbb01d17,Abdurrahman Karamancioglu,"Department of Electrical & Electronics Engineering, Eskisehir Osmangazi University, Eskisehir, Turkey",2015,Eskisehir Osmangazi University,Department of Electrical & Electronics Engineering,,org_10010,dept_10011
+562d54bf45cedb3398dca36d,Reza A. Ashrafi,"Department of Electrical and Electronics Engineering, Bogazici University, Istanbul, Turkey",2015,Bogazici University,Department of Electrical and Electronics Engineering,,org_10000,dept_10204
+53f462a1dabfaedf4363703c,Ali Emre Pusane,"Department of Electrical and Electronics Engineering, Bogazici University, Istanbul, Turkey",2015,Bogazici University,Department of Electrical and Electronics Engineering,,org_10000,dept_10204
+563147aa45cedb3399d55d66,Ismail Demirkan,"Department of Electrical and Electronics Engineering, Bogazici University, Istanbul, Turkey",2015,Bogazici University,Department of Electrical and Electronics Engineering,,org_10000,dept_10204
+53f42e8fdabfaedce54d4b3e,Asil Oztekin,"Department of Operations and Information Systems, Manning School of Business, University of Massachusetts Lowell, Lowell, MA 01854, USA",2016,University of Massachusetts Lowell,Department of Operations and Information Systems,,org_10228,dept_10205
+author_000140,Recep Kizilaslan,"Department of Industrial Engineering, School of Engineering, Fatih University, Buyukcekmece, 34500 İstanbul, Turkey",2016,Fatih University,Department of Industrial Engineering,,org_10229,dept_10206
+author_000141,Steven Freund,"Department of Finance, Manning School of Business, University of Massachusetts Lowell, Lowell, MA 01854, USA",2016,University of Massachusetts Lowell,Department of Finance,,org_10228,dept_10207
+53f46263dabfaedd74e59920,Ali Iseri,"Department of Industrial Engineering, School of Engineering, Bursa Orhan Gazi University, Yildirim, 16310 Bursa, Turkey",2016,Bursa Orhan Gazi University,Department of Industrial Engineering,,org_10230,dept_10208
+53f430a1dabfaee43ebef178,Okan Asik,Bogazici Univ,2016,Bogazici Univ,,,org_10018,
+563205ce45cedb3399f976b6,H. Levent Akin,Bogazici Univ,2016,Bogazici Univ,,,org_10018,
